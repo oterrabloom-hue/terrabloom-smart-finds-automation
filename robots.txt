@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oterrabloom-hue.github.io/terrabloom-smart-finds-automation/sitemap.xml
