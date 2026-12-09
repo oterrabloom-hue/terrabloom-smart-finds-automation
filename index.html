@@ -70,6 +70,10 @@
   .btn-details:hover { background: #e8f5e9; }
   .sort-bar { display: flex; gap: 8px; justify-content: center; align-items: center; margin: 10px 0 0; font-size: 14px; font-weight: 700; color: #177245; }
   .sort-select { padding: 9px 12px; border-radius: 999px; border: 2px solid #177245; background: #fff; color: #177245; font-weight: 700; font-size: 14px; cursor: pointer; }
+  .search-bar { margin: 16px 0 0; }
+  .search-input { width: 100%; padding: 11px 16px; border-radius: 999px; border: 2px solid #177245; font-size: 15px; font-family: inherit; color: #1c2b1e; background: #fff; outline: none; }
+  .search-input:focus { border-color: #125c37; box-shadow: 0 0 0 3px rgba(23,114,69,.2); }
+  .no-results { text-align: center; color: #555; font-size: 15px; margin: 24px 0; }
   .coming { margin-top: 20px; background: #fff; border: 2px dashed #177245; border-radius: 14px; padding: 16px; display: flex; gap: 14px; align-items: center; }
   .coming img { width: 96px; height: 96px; object-fit: cover; border-radius: 10px; flex-shrink: 0; }
   .coming h3 { margin: 0 0 4px; font-size: 17px; }
@@ -91,6 +95,10 @@
     <h2>Best Daraz Finds in Pakistan</h2>
     <p>Hand-picked Daraz products for your home, kitchen and garden — checked on the listing before we share them.</p>
   </section>
+
+<div class="search-bar">
+    <input type="search" id="search-input" class="search-input" placeholder="Search products…" aria-label="Search products" />
+  </div>
 
   <div class="filters" role="group" aria-label="Filter products by category">
 <button type="button" class="filter-btn active" data-filter="all">All (15)</button><button type="button" class="filter-btn" data-filter="fashion">Fashion (4)</button><button type="button" class="filter-btn" data-filter="watches-tech">Watches & Tech (4)</button><button type="button" class="filter-btn" data-filter="beauty">Beauty (2)</button><button type="button" class="filter-btn" data-filter="home-garden">Home & Garden (5)</button>
@@ -273,6 +281,8 @@
     </article>
   </div>
 
+  <p id="no-results" class="no-results" hidden>No products found — try another word.</p>
+
   <p class="note">Prices were checked on Daraz in Nov–Dec 2026 and may change — the price on Daraz at checkout is final.</p>
 
   <section class="roundup-banner">
@@ -309,15 +319,23 @@
     var btns = document.querySelectorAll('.filter-btn');
     var grid = document.querySelector('.grid');
     var sortSel = document.getElementById('sort-select');
+    var searchInput = document.getElementById('search-input');
+    var noResults = document.getElementById('no-results');
     var cards = Array.prototype.slice.call(document.querySelectorAll('.grid .card'));
     var currentFilter = 'all';
+    var query = '';
     function priceOf(c) {
       var v = parseFloat(c.getAttribute('data-price'));
       return isNaN(v) ? null : v;
     }
+    function matchesSearch(c) {
+      if (!query) return true;
+      var hay = (c.querySelector('h3').textContent + ' ' + c.querySelector('.benefit').textContent).toLowerCase();
+      return hay.indexOf(query) !== -1;
+    }
     function apply() {
       var visible = cards.filter(function (c) {
-        return currentFilter === 'all' || c.getAttribute('data-category') === currentFilter;
+        return (currentFilter === 'all' || c.getAttribute('data-category') === currentFilter) && matchesSearch(c);
       });
       var mode = sortSel.value;
       if (mode === 'low-high' || mode === 'high-low') {
@@ -335,6 +353,7 @@
       cards.forEach(function (c) {
         if (visible.indexOf(c) === -1) c.style.display = 'none';
       });
+      noResults.hidden = visible.length !== 0;
     }
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
@@ -345,6 +364,10 @@
       });
     });
     sortSel.addEventListener('change', apply);
+    searchInput.addEventListener('input', function () {
+      query = searchInput.value.trim().toLowerCase();
+      apply();
+    });
   })();
 </script>
 </body>
