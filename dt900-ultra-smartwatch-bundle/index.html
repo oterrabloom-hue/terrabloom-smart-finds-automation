@@ -18,6 +18,25 @@
   gtag('js', new Date());
   gtag('config', 'G-6K7MD40Q8K');
 </script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function track(link) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'order_click', {
+            'product': link.getAttribute('data-product') || 'unknown',
+            'page': link.getAttribute('data-page') || 'unknown',
+            'transport_type': 'beacon'
+          });
+        }
+      } catch (e) { /* tracking must never break the click */ }
+    }
+    var links = document.querySelectorAll('a[data-track-order]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { track(this); });
+    }
+  });
+</script>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #f2f6f2; color: #1c2b1e; line-height: 1.55; }
@@ -65,7 +84,7 @@
       <p class="benefit">10-in-1 smartwatch bundle — 49mm AMOLED screen, calls from your wrist, wireless charging, and 7 straps + earbuds in the box.</p>
       <p class="rating">⭐ 4.7/5 · 2,887 ratings</p>
       <p class="price">Rs. 2,099 <span class="was">Rs. 5,000</span></p>
-      <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+      <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="dt900-ultra-smartwatch-bundle" data-page="product">Order on Daraz</a>
     </div>
   </article>
   <section class="related"><h3>You may also like</h3><ul><li><a href="../zero-luna-smartwatch/">Zero Luna Smart Watch — 1.39&quot; TFT Display</a> — <span class="rel-price">Rs. 4,995</span></li><li><a href="../kamal-solar-power-bank-50000mah/">KAMAL Solar Power Bank — 50000mAh</a> — <span class="rel-price">Rs. 5,999</span></li><li><a href="../zero-elite-smartwatch/">Zero Elite Smart Watch — 2.04&quot; AMOLED Display</a> — <span class="rel-price">Rs. 8,995</span></li></ul></section>

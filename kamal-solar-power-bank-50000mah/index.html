@@ -18,6 +18,25 @@
   gtag('js', new Date());
   gtag('config', 'G-6K7MD40Q8K');
 </script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function track(link) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'order_click', {
+            'product': link.getAttribute('data-product') || 'unknown',
+            'page': link.getAttribute('data-page') || 'unknown',
+            'transport_type': 'beacon'
+          });
+        }
+      } catch (e) { /* tracking must never break the click */ }
+    }
+    var links = document.querySelectorAll('a[data-track-order]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { track(this); });
+    }
+  });
+</script>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #f2f6f2; color: #1c2b1e; line-height: 1.55; }
@@ -65,7 +84,7 @@
       <p class="benefit">Solar power bank that charges your phone 2–3 times — dual USB + Type-C, 4 built-in cables, LED torch.</p>
       <p class="rating">⭐ 4.7/5 · 77 ratings</p>
       <p class="price">Rs. 5,999 <span class="was">Rs. 7,500</span></p>
-      <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23006" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+      <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23006" target="_blank" rel="sponsored noopener" data-track-order data-product="kamal-solar-power-bank-50000mah" data-page="product">Order on Daraz</a>
     </div>
   </article>
   <section class="related"><h3>You may also like</h3><ul><li><a href="../zero-luna-smartwatch/">Zero Luna Smart Watch — 1.39&quot; TFT Display</a> — <span class="rel-price">Rs. 4,995</span></li><li><a href="../zero-elite-smartwatch/">Zero Elite Smart Watch — 2.04&quot; AMOLED Display</a> — <span class="rel-price">Rs. 8,995</span></li><li><a href="../dt900-ultra-smartwatch-bundle/">DT900 Ultra 10-in-1 Smartwatch Bundle — 7 Straps + Earbuds</a> — <span class="rel-price">Rs. 2,099</span></li></ul></section>

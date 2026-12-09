@@ -18,6 +18,25 @@
   gtag('js', new Date());
   gtag('config', 'G-6K7MD40Q8K');
 </script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function track(link) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'order_click', {
+            'product': link.getAttribute('data-product') || 'unknown',
+            'page': link.getAttribute('data-page') || 'unknown',
+            'transport_type': 'beacon'
+          });
+        }
+      } catch (e) { /* tracking must never break the click */ }
+    }
+    var links = document.querySelectorAll('a[data-track-order]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { track(this); });
+    }
+  });
+</script>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #f2f6f2; color: #1c2b1e; line-height: 1.55; }

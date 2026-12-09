@@ -18,6 +18,25 @@
   gtag('js', new Date());
   gtag('config', 'G-6K7MD40Q8K');
 </script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function track(link) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'order_click', {
+            'product': link.getAttribute('data-product') || 'unknown',
+            'page': link.getAttribute('data-page') || 'unknown',
+            'transport_type': 'beacon'
+          });
+        }
+      } catch (e) { /* tracking must never break the click */ }
+    }
+    var links = document.querySelectorAll('a[data-track-order]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { track(this); });
+    }
+  });
+</script>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #f2f6f2; color: #1c2b1e; line-height: 1.55; }
@@ -65,7 +84,7 @@
       <p class="benefit">100% waterproof 2-piece hooded rain jacket + trouser set — sealed seams, breathable and windproof, one size fits all, for men and women.</p>
       <p class="rating">⭐ 4.7/5 · 2,412 ratings</p>
       <p class="price">Rs. 1,092 <span class="was">Rs. 2,000</span></p>
-      <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+      <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="rain-suit-2-piece" data-page="product">Order on Daraz</a>
     </div>
   </article>
   <section class="related"><h3>You may also like</h3><ul><li><a href="../pashmina-shawl/">Winter Pashmina Wool Shawl — 100% Premium Wool, 45 x 90 Inches</a> — <span class="rel-price">Rs. 1,850</span></li><li><a href="../dealistaan-puffer-jacket/">Dealistaan Puffer Stylish Winter Jacket For Men</a> — <span class="rel-price">Rs. 2,499</span></li><li><a href="../mens-faux-leather-puffer-jacket/">Men&#x27;s Black Faux Leather Puffer Jacket with Fur Collar</a> — <span class="rel-price">Rs. 5,799</span></li></ul></section>

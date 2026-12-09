@@ -18,6 +18,25 @@
   gtag('js', new Date());
   gtag('config', 'G-6K7MD40Q8K');
 </script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function track(link) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'order_click', {
+            'product': link.getAttribute('data-product') || 'unknown',
+            'page': link.getAttribute('data-page') || 'unknown',
+            'transport_type': 'beacon'
+          });
+        }
+      } catch (e) { /* tracking must never break the click */ }
+    }
+    var links = document.querySelectorAll('a[data-track-order]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { track(this); });
+    }
+  });
+</script>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #f2f6f2; color: #1c2b1e; line-height: 1.55; }
@@ -121,7 +140,7 @@
         <p class="benefit">100% organic fertilizer and soil conditioner — better soil, water holding and root growth.</p>
         
         <p class="price">Rs. 140 <span class="was">Rs. 200</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23004" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23004" target="_blank" rel="sponsored noopener" data-track-order data-product="vermicompost-black-gold-1kg" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="vermicompost-black-gold-1kg/">View Details</a>
       </div>
     </article>
@@ -132,7 +151,7 @@
         <p class="benefit">Organic manure with NPK 6-1-2 — feeds plants and protects roots from nematodes, termites and fungi.</p>
         <p class="rating">⭐ 4.7/5 · 293 ratings</p>
         <p class="price">Rs. 250 <span class="was">Rs. 300</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23005" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23005" target="_blank" rel="sponsored noopener" data-track-order data-product="neem-cake-powder-400gm" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="neem-cake-powder-400gm/">View Details</a>
       </div>
     </article>
@@ -143,7 +162,7 @@
         <p class="benefit">10 summer vegetable packs for kitchen gardening — sow Feb 15 to May 15, covers about 1,360 sq ft.</p>
         <p class="rating">⭐ 4.5/5 · 208 ratings</p>
         <p class="price">Rs. 290 <span class="was">Rs. 299</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23003" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23003" target="_blank" rel="sponsored noopener" data-track-order data-product="vegetable-seeds-10-pack" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="vegetable-seeds-10-pack/">View Details</a>
       </div>
     </article>
@@ -154,7 +173,7 @@
         <p class="benefit">Multipurpose organic fertilizer for plants, lawn and garden — vegetables, fruits, herbs and flowers.</p>
         <p class="rating">⭐ 5.0/5 · 26 ratings</p>
         <p class="price">Rs. 582 <span class="was">Rs. 699</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23002" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23002" target="_blank" rel="sponsored noopener" data-track-order data-product="organic-compost-6kg" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="organic-compost-6kg/">View Details</a>
       </div>
     </article>
@@ -165,7 +184,7 @@
         <p class="benefit">SPF 60 PA*** broad-spectrum sunblock for men and women — non-greasy, for sensitive skin.</p>
         <p class="rating">⭐ 4.6/5 · 1,013 ratings</p>
         <p class="price">Rs. 995</p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23008" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23008" target="_blank" rel="sponsored noopener" data-track-order data-product="sunliv-sunscreen-spf-60" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="sunliv-sunscreen-spf-60/">View Details</a>
       </div>
     </article>
@@ -176,7 +195,7 @@
         <p class="benefit">Solar power bank that charges your phone 2–3 times — dual USB + Type-C, 4 built-in cables, LED torch.</p>
         <p class="rating">⭐ 4.7/5 · 77 ratings</p>
         <p class="price">Rs. 5,999 <span class="was">Rs. 7,500</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23006" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23006" target="_blank" rel="sponsored noopener" data-track-order data-product="kamal-solar-power-bank-50000mah" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="kamal-solar-power-bank-50000mah/">View Details</a>
       </div>
     </article>
@@ -187,7 +206,7 @@
         <p class="benefit">Runs on sunlight alone — moves up to 2,100 litres of water per hour and lifts it up to 70 ft. No electricity bill.</p>
         <p class="rating">⭐ 5.0/5 · 1 rating</p>
         <p class="price">Rs. 10,000</p>
-        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23007" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/aff_c?offer_id=164&amp;aff_id=174369&amp;url_id=23007" target="_blank" rel="sponsored noopener" data-track-order data-product="solar-water-pump-12v" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="solar-water-pump-12v/">View Details</a>
       </div>
     </article>
@@ -198,7 +217,7 @@
         <p class="benefit">Warm winter puffer with a soft fur collar — blocks the cold wind and keeps the heat in.</p>
         <p class="rating">⭐ 5.0/5 · 27 ratings</p>
         <p class="price">Rs. 5,799</p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="mens-faux-leather-puffer-jacket" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="mens-faux-leather-puffer-jacket/">View Details</a>
       </div>
     </article>
@@ -209,7 +228,7 @@
         <p class="benefit">Stylish winter puffer for men — warm and lightweight, three colours, sizes S–XXL.</p>
         <p class="rating">⭐ 4.5/5 · 71 ratings</p>
         <p class="price">Rs. 2,499 <span class="was">Rs. 8,000</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="dealistaan-puffer-jacket" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="dealistaan-puffer-jacket/">View Details</a>
       </div>
     </article>
@@ -220,7 +239,7 @@
         <p class="benefit">Fruity fragrance with fresh pineapple, apple and bergamot top notes — lasts up to 12 hours.</p>
         <p class="rating">⭐ 4.5/5 · 6,791 ratings</p>
         <p class="price">Rs. 3,150</p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="catch-22-perfume-100ml" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="catch-22-perfume-100ml/">View Details</a>
       </div>
     </article>
@@ -231,7 +250,7 @@
         <p class="benefit">2.04&quot; AMOLED smartwatch with Bluetooth 5.3 calling, heart rate, SpO2 and sleep tracking — IP67 water resistant with 5–7 days of battery life.</p>
         <p class="rating">⭐ 4.7/5 · 105 ratings</p>
         <p class="price">Rs. 8,995 <span class="was">Rs. 29,999</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="zero-elite-smartwatch" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="zero-elite-smartwatch/">View Details</a>
       </div>
     </article>
@@ -242,7 +261,7 @@
         <p class="benefit">1.39&quot; TFT smartwatch with Bluetooth calling, 100+ watch faces and SpO2 + heart rate tracking — IP67 water resistant with 7–9 days of battery life.</p>
         <p class="rating">⭐ 4.8/5 · 1,878 ratings</p>
         <p class="price">Rs. 4,995 <span class="was">Rs. 21,499</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="zero-luna-smartwatch" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="zero-luna-smartwatch/">View Details</a>
       </div>
     </article>
@@ -253,7 +272,7 @@
         <p class="benefit">100% premium pashmina wool shawl — soft, lightweight and breathable, 45 x 90 inches, plain elegant design in a range of colours, for women and girls.</p>
         <p class="rating">⭐ 5.0/5 · 43 ratings</p>
         <p class="price">Rs. 1,850 <span class="was">Rs. 2,500</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="pashmina-shawl" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="pashmina-shawl/">View Details</a>
       </div>
     </article>
@@ -264,7 +283,7 @@
         <p class="benefit">100% waterproof 2-piece hooded rain jacket + trouser set — sealed seams, breathable and windproof, one size fits all, for men and women.</p>
         <p class="rating">⭐ 4.7/5 · 2,412 ratings</p>
         <p class="price">Rs. 1,092 <span class="was">Rs. 2,000</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="rain-suit-2-piece" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="rain-suit-2-piece/">View Details</a>
       </div>
     </article>
@@ -275,7 +294,7 @@
         <p class="benefit">10-in-1 smartwatch bundle — 49mm AMOLED screen, calls from your wrist, wireless charging, and 7 straps + earbuds in the box.</p>
         <p class="rating">⭐ 4.7/5 · 2,887 ratings</p>
         <p class="price">Rs. 2,099 <span class="was">Rs. 5,000</span></p>
-        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener">Order on Daraz</a>
+        <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="dt900-ultra-smartwatch-bundle" data-page="homepage">Order on Daraz</a>
         <a class="btn btn-details" href="dt900-ultra-smartwatch-bundle/">View Details</a>
       </div>
     </article>
