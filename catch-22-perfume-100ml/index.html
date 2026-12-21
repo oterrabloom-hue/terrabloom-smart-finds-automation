@@ -109,6 +109,14 @@
   .delivery-steps strong { display: block; color: #1c2b1e; font-size: 13px; }
   .delivery-steps span { display: block; margin-top: 2px; }
   .delivery-note { margin: 10px 0 0; font-size: 12px; color: #666; text-align: center; }
+  .order-bridge { margin-top: 12px; background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 12px 14px; }
+  .order-bridge h3 { margin: 0 0 8px; font-size: 15px; color: #14532d; }
+  .order-bridge ol { margin: 0 0 10px; padding-left: 20px; font-size: 14px; }
+  .order-bridge li { margin: 0 0 5px; }
+  .copy-name-btn { display: block; width: 100%; text-align: center; background: #177245; color: #fff; border: 0; font-weight: 800; padding: 12px 16px; border-radius: 10px; font-size: 15px; cursor: pointer; font-family: inherit; }
+  .copy-name-btn:hover { background: #125c37; }
+  .copy-name-msg { margin: 6px 0 0; font-size: 13px; color: #177245; min-height: 16px; text-align: center; }
+  .card .copy-name-btn { margin-top: 8px; padding: 10px 12px; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -127,6 +135,16 @@
       <p class="rating">⭐ 4.5/5 · 6,841 ratings</p>
       <p class="price">Rs. 3,180</p>
       <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="catch-22-perfume-100ml" data-page="product">Order on Daraz</a>
+      <section class="order-bridge" aria-label="How to order on Daraz">
+        <h3>How to order on Daraz — 3 easy steps</h3>
+        <ol>
+          <li><strong>Copy the exact product name</strong> with the green button below.</li>
+          <li><strong>Tap the orange Order on Daraz button</strong> above. If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Paste the name in the Daraz search bar</strong> and pick the listing that matches Rs. 3,180 and rating 4.5/5 · 6,841 ratings.</li>
+        </ol>
+        <button type="button" class="copy-name-btn" data-copy-name="Catch 22 Perfume for Men — 100ml">Copy Product Name</button>
+        <p class="copy-name-msg" aria-live="polite"></p>
+      </section>
       <p class="checked">Price checked on Daraz: 21 December 2026 — Daraz prices can change, the price at checkout is final.</p>
       <div class="share-box">
         <p class="share-title">Share this find</p>
@@ -201,6 +219,30 @@
     for (var j = 0; j < ranges.length; j++) {
       var parts = ranges[j].getAttribute('data-delivery-range').split('-');
       ranges[j].textContent = fmt(addDays(parseInt(parts[0], 10))) + ' – ' + fmt(addDays(parseInt(parts[1], 10)));
+    }
+    var copyBtns = document.querySelectorAll('.copy-name-btn');
+    for (var c = 0; c < copyBtns.length; c++) {
+      copyBtns[c].addEventListener('click', function () {
+        var name = this.getAttribute('data-copy-name');
+        var box = this.parentNode;
+        var msg = box ? box.querySelector('.copy-name-msg') : null;
+        var self = this;
+        function done() {
+          self.textContent = 'Copied! Now tap Order on Daraz';
+          if (msg) msg.textContent = 'Name copied — paste it in the Daraz search bar.';
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = name; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); done(); }
+          catch (e) { if (msg) msg.textContent = name; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(name).then(done, fallback);
+        } else { fallback(); }
+      });
     }
     var btn = document.querySelector('.share-copy');
     if (btn) {

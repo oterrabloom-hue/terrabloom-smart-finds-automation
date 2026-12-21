@@ -102,6 +102,14 @@
   .delivery-steps strong { display: block; color: #1c2b1e; font-size: 13px; }
   .delivery-steps span { display: block; margin-top: 2px; }
   .delivery-note { margin: 10px 0 0; font-size: 12px; color: #666; text-align: center; }
+  .order-bridge { margin-top: 12px; background: #fff8e1; border: 1px solid #ffe082; border-radius: 10px; padding: 12px 14px; }
+  .order-bridge h3 { margin: 0 0 8px; font-size: 15px; color: #14532d; }
+  .order-bridge ol { margin: 0 0 10px; padding-left: 20px; font-size: 14px; }
+  .order-bridge li { margin: 0 0 5px; }
+  .copy-name-btn { display: block; width: 100%; text-align: center; background: #177245; color: #fff; border: 0; font-weight: 800; padding: 12px 16px; border-radius: 10px; font-size: 15px; cursor: pointer; font-family: inherit; }
+  .copy-name-btn:hover { background: #125c37; }
+  .copy-name-msg { margin: 6px 0 0; font-size: 13px; color: #177245; min-height: 16px; text-align: center; }
+  .card .copy-name-btn { margin-top: 8px; padding: 10px 12px; font-size: 14px; }
 
   .intro { margin: 18px 0 4px; font-size: 15px; }
   .rank { display: inline-block; background: #177245; color: #fff; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; margin: 0 0 8px; }
@@ -138,6 +146,16 @@
       <p class="rating">⭐ 4.8/5 · 78 ratings</p>
       <p class="price">Rs. 2,400</p>
       <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="j-janan-sport-perfume-30ml" data-page="comparison">Order on Daraz</a>
+      <section class="order-bridge" aria-label="How to order on Daraz">
+        <h3>How to order on Daraz — 3 easy steps</h3>
+        <ol>
+          <li><strong>Copy the exact product name</strong> with the green button below.</li>
+          <li><strong>Tap the orange Order on Daraz button</strong> above. If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Paste the name in the Daraz search bar</strong> and pick the listing that matches Rs. 2,400 and rating 4.8/5 · 78 ratings.</li>
+        </ol>
+        <button type="button" class="copy-name-btn" data-copy-name="J. Janan Sport Perfume 30ml for Men">Copy Product Name</button>
+        <p class="copy-name-msg" aria-live="polite"></p>
+      </section>
       <a class="btn btn-details" href="../j-janan-sport-perfume-30ml/">View Product Details</a>
     </div>
   </article>
@@ -150,6 +168,16 @@
       <p class="rating">⭐ 4.8/5 · 467 ratings</p>
       <p class="price">Rs. 9,750 <span class="was">Rs. 10,910</span></p>
       <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="khamrah-lattafa-perfume-100ml" data-page="comparison">Order on Daraz</a>
+      <section class="order-bridge" aria-label="How to order on Daraz">
+        <h3>How to order on Daraz — 3 easy steps</h3>
+        <ol>
+          <li><strong>Copy the exact product name</strong> with the green button below.</li>
+          <li><strong>Tap the orange Order on Daraz button</strong> above. If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Paste the name in the Daraz search bar</strong> and pick the listing that matches Rs. 9,750 and rating 4.8/5 · 467 ratings.</li>
+        </ol>
+        <button type="button" class="copy-name-btn" data-copy-name="Khamrah by Lattafa Perfume 100ml EDP — Unisex">Copy Product Name</button>
+        <p class="copy-name-msg" aria-live="polite"></p>
+      </section>
       <a class="btn btn-details" href="../khamrah-lattafa-perfume-100ml/">View Product Details</a>
     </div>
   </article>
@@ -165,11 +193,68 @@
   </section>
   <section class="related"><h3>More comparisons</h3><ul><li><a href="../khamrah-vs-oud-mood-perfume/">Khamrah vs Oud Mood — Which Lattafa Perfume Is Better?</a></li><li><a href="../top-perfumes-under-3000-pakistan/">Top Perfumes Under Rs. 3,000 in Pakistan — Daraz Prices Checked</a></li><li><a href="../best-perfumes-under-2500-pakistan/">Best Perfumes Under Rs. 2,500 in Pakistan — Daraz Prices Checked</a></li></ul></section>
   <p class="disclosure">Affiliate links — I may earn a small commission if you buy through these links, at no extra cost to you. #ad</p>
-  <p class="note">Prices and ratings checked on Daraz in December 2026 and may change — the price on Daraz at checkout is final. Tap Order on Daraz, then search the exact product name shown on this page if Daraz opens its homepage.</p>
+  <p class="note">Prices and ratings checked on Daraz in December 2026 and may change — the price on Daraz at checkout is final. Use the Copy Product Name button, tap Order on Daraz, then paste the name in the Daraz search bar if Daraz opens its homepage.</p>
   <footer>
     <p>Terrabloom Smart Finds — Best Daraz Finds in Pakistan 🇵🇰</p>
     <p>Contact: <a href="mailto:oterrabloom@gmail.com">oterrabloom@gmail.com</a> · <a href="../privacy-policy.html">Privacy Policy</a></p>
   </footer>
 </div>
+<script>
+  (function () {
+    function fmt(d) { return d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }); }
+    function addDays(n) { var d = new Date(); d.setDate(d.getDate() + n); return d; }
+    var spans = document.querySelectorAll('[data-delivery-days]');
+    for (var i = 0; i < spans.length; i++) {
+      spans[i].textContent = fmt(addDays(parseInt(spans[i].getAttribute('data-delivery-days'), 10)));
+    }
+    var ranges = document.querySelectorAll('[data-delivery-range]');
+    for (var j = 0; j < ranges.length; j++) {
+      var parts = ranges[j].getAttribute('data-delivery-range').split('-');
+      ranges[j].textContent = fmt(addDays(parseInt(parts[0], 10))) + ' – ' + fmt(addDays(parseInt(parts[1], 10)));
+    }
+    var copyBtns = document.querySelectorAll('.copy-name-btn');
+    for (var c = 0; c < copyBtns.length; c++) {
+      copyBtns[c].addEventListener('click', function () {
+        var name = this.getAttribute('data-copy-name');
+        var box = this.parentNode;
+        var msg = box ? box.querySelector('.copy-name-msg') : null;
+        var self = this;
+        function done() {
+          self.textContent = 'Copied! Now tap Order on Daraz';
+          if (msg) msg.textContent = 'Name copied — paste it in the Daraz search bar.';
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = name; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); done(); }
+          catch (e) { if (msg) msg.textContent = name; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(name).then(done, fallback);
+        } else { fallback(); }
+      });
+    }
+    var btn = document.querySelector('.share-copy');
+    if (btn) {
+      btn.addEventListener('click', function () {
+        var url = btn.getAttribute('data-copy-url');
+        var msg = document.querySelector('.share-msg');
+        function done() { if (msg) msg.textContent = 'Link copied!'; }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); done(); } catch (e) { if (msg) msg.textContent = url; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, fallback);
+        } else { fallback(); }
+      });
+    }
+  })();
+</script>
 </body>
 </html>
