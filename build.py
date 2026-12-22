@@ -1071,7 +1071,7 @@ PRODUCTS = [
          price='Rs. 7,500', was='Rs. 8,770', rating='4.9/5 · 25 ratings', url=SHBQD, og_image='https://mixlier.com.br/wp-content/uploads/2026/08/Lattafa-Fakhar-Rose-Feminino-Eau-de-Parfum-100ml-5.png', checked="16 December 2026",
          seo_title='Lattafa Fakhar Rose Perfume 100ml EDP for Women — Rs. 7,500 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Fakhar Rose perfume price in Pakistan: Rs. 7,500 for the Lattafa Fakhar Rose 100ml EDP for women (was Rs. 8,770). Rated 4.9/5 from 25 ratings on Daraz. Rose, tuberose, jasmine, vanilla and white musk. Order on Daraz Pakistan.',
-         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Floral fragrance for women by Lattafa</li>\n        <li>Top notes: fruits, lily, pomegranate and aldehydes</li>\n        <li>Heart notes: tuberose, jasmine, gardenia, honeysuckle, ylang-ylang, rose and peony</li>\n        <li>Base notes: vanilla, white musk, ambroxan and sandalwood</li>\n        <li>100ml eau de parfum (EDP)</li>\n        <li>Rated 4.9/5 from 25 buyer ratings on Daraz</li>\n        <li>Sold by Shop ForEver; Cash on Delivery available</li>\n      </ul>\n      <p><strong>Best for:</strong> women who love a soft floral rose fragrance for daily wear, office, dinners and gifting.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Lattafa</li>\n        <li>Fragrance: Fakhar Rose</li>\n        <li>Size: 100ml EDP</li>\n        <li>For: Women</li>\n        <li>Family: Floral</li>\n        <li>Price: Rs. 7,500 on Daraz Pakistan (was Rs. 8,770)</li>\n        <li>Rating: 4.9/5 from 25 ratings</li>\n        <li>Seller: Shop ForEver</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is it in stock?</strong><br />When we checked on 15 December 2026 the Daraz listing said almost sold out, so please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>What does it smell like?</strong><br />Soft and floral: fruity lily and pomegranate at the start, rose and jasmine in the middle, and vanilla with white musk in the dry-down.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
+         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Floral fragrance for women by Lattafa</li>\n        <li>Top notes: fruits, lily, pomegranate and aldehydes</li>\n        <li>Heart notes: tuberose, jasmine, gardenia, honeysuckle, ylang-ylang, rose and peony</li>\n        <li>Base notes: vanilla, white musk, ambroxan and sandalwood</li>\n        <li>100ml eau de parfum (EDP)</li>\n        <li>Rated 4.9/5 from 25 buyer ratings on Daraz</li>\n        <li>Sold by Shop ForEver; Cash on Delivery available</li>\n      </ul>\n      <p><strong>Best for:</strong> women who love a soft floral rose fragrance for daily wear, office, dinners and gifting.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Lattafa</li>\n        <li>Fragrance: Fakhar Rose</li>\n        <li>Size: 100ml EDP</li>\n        <li>For: Women</li>\n        <li>Family: Floral</li>\n        <li>Price: Rs. 7,500 on Daraz Pakistan (was Rs. 8,770)</li>\n        <li>Rating: 4.9/5 from 25 ratings</li>\n        <li>Seller: Shop ForEver</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is it in stock?</strong><br />Please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>What does it smell like?</strong><br />Soft and floral: fruity lily and pomegranate at the start, rose and jasmine in the middle, and vanilla with white musk in the dry-down.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 15 live re-verify (Daraz page crawled 05:55 UTC): in stock, Rs. 2,200, 4.9/5 · 11 ratings. No deeplink — generic SHBQD.
     dict(key='zarar', name='J. Zarar Perfume 30ml Miniature for Men',
          benefit='Original J. (Junaid Jamshed) Zarar perfume for men in a 30ml miniature — fresh and marine, pocket and travel size, from the official Junaid Jamshed store on Daraz.',
@@ -1113,7 +1113,7 @@ PRODUCTS = [
          price='Rs. 1,636', was='Rs. 1,963', rating='4.7/5 · 794 ratings', url=SHBQD, og_image='https://img.drz.lazcdn.com/g/kf/S062ef6ed3d764e8e8830ade7f20fca50T.jpg_720x720q80.jpg', checked="16 December 2026",
          seo_title='Smart Touch Watch 7-in-1 Bluetooth Calling — Rs. 1,636 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Smart watch price in Pakistan: Rs. 1,636 for the Smart Touch Watch 7-in-1 with Bluetooth calling and 7 straps (was Rs. 1,963). Rated 4.7/5 from 794 ratings on Daraz. Order on Daraz Pakistan.',
-         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>7-in-1 set: smartwatch with 7 straps included</li>\n        <li>Bluetooth calling — answer calls from your wrist</li>\n        <li>Fitness watch features for daily activity tracking</li>\n        <li>Touch display, easy to use</li>\n        <li>Rated 4.7/5 from 794 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> anyone who wants a calling smartwatch with strap options for office, gym and daily wear, without spending much.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Product: Smart Touch Watch collection, 7-in-1</li>\n        <li>Calling: Bluetooth calling</li>\n        <li>Straps: 7 included</li>\n        <li>Price: Rs. 1,636 on Daraz Pakistan for the 7-in-1 variant (was Rs. 1,963; other variants differ)</li>\n        <li>Rating: 4.7/5 from 794 ratings</li>\n        <li>Seller: VJP OFFICIAL D-choice</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>What does 7-in-1 mean?</strong><br />The box includes the smartwatch with 7 straps, so you can change the strap colour and style with your outfit.</p>\n      <p><strong>Is it in stock?</strong><br />When we checked on 16 December 2026 the Daraz listing said almost sold out, so please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
+         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>7-in-1 set: smartwatch with 7 straps included</li>\n        <li>Bluetooth calling — answer calls from your wrist</li>\n        <li>Fitness watch features for daily activity tracking</li>\n        <li>Touch display, easy to use</li>\n        <li>Rated 4.7/5 from 794 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> anyone who wants a calling smartwatch with strap options for office, gym and daily wear, without spending much.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Product: Smart Touch Watch collection, 7-in-1</li>\n        <li>Calling: Bluetooth calling</li>\n        <li>Straps: 7 included</li>\n        <li>Price: Rs. 1,636 on Daraz Pakistan for the 7-in-1 variant (was Rs. 1,963; other variants differ)</li>\n        <li>Rating: 4.7/5 from 794 ratings</li>\n        <li>Seller: VJP OFFICIAL D-choice</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>What does 7-in-1 mean?</strong><br />The box includes the smartwatch with 7 straps, so you can change the strap colour and style with your outfit.</p>\n      <p><strong>Is it in stock?</strong><br />Please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 19 live re-verify (Daraz page crawled 12:45 UTC): in stock, Rs. 2,199, 4.9/5 · 284 ratings. No deeplink — generic SHBQD.
     dict(key='halogen', name='Halogen Dish Heater — Sun Heater with Stand, 2 Heat Settings',
          benefit='12-inch dish heater (sun heater) with wide-angle oscillation and adjustable height stand — 2 heat settings from 300 to 600 watts for instant spot heating.',
@@ -1148,7 +1148,7 @@ PRODUCTS = [
          price='Rs. 8,999', was='Rs. 29,999', rating='4.2/5 · 17 ratings', url=SHBQD, og_image='https://img.drz.lazcdn.com/static/pk/p/bc6f83662817552b8b7d129fe3623a68.png_720x720q80.png', checked="16 December 2026",
          seo_title='Dany Evolution Smartwatch AMOLED — Rs. 8,999 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Dany Evolution smartwatch price in Pakistan: Rs. 8,999 with 1.43-inch AMOLED display, Bluetooth calling, IP67 and 1-year brand warranty (was Rs. 29,999). Rated 4.2/5 from 17 ratings on Daraz. Order on Daraz Pakistan.',
-         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>1.43-inch AMOLED HD display, 466x466 resolution</li>\n        <li>Bluetooth 5.1 with calling support — calls from your wrist</li>\n        <li>Health tracking: heart rate, SpO2, blood pressure and sleep</li>\n        <li>Sports modes and female health tracking</li>\n        <li>IP67 water resistance, stainless steel body, 320mAh battery</li>\n        <li>Notifications, voice assistant and remote controls</li>\n        <li>1-year brand warranty on the listing</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men and women who want a premium-looking AMOLED smartwatch with calling and health tracking, backed by a brand warranty.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Dany</li>\n        <li>Model: Evolution</li>\n        <li>Display: 1.43-inch AMOLED, 466x466</li>\n        <li>Calling: Bluetooth 5.1 calling</li>\n        <li>Health: Heart rate, SpO2, blood pressure, sleep</li>\n        <li>Water resistance: IP67</li>\n        <li>Battery: 320mAh</li>\n        <li>Warranty: 1-year brand warranty</li>\n        <li>Price: Rs. 8,999 on Daraz Pakistan (was Rs. 29,999)</li>\n        <li>Rating: 4.2/5 from 17 ratings</li>\n        <li>Seller: Audionic (Flagship)</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is the rating strong?</strong><br />Honestly, it has only 17 ratings so far at 4.2/5 — a small number. The 1-year brand warranty and flagship seller are the reassurance here; check recent reviews on Daraz before ordering.</p>\n      <p><strong>Is it in stock?</strong><br />When we checked on 16 December 2026 the Daraz listing said almost sold out, so please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
+         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>1.43-inch AMOLED HD display, 466x466 resolution</li>\n        <li>Bluetooth 5.1 with calling support — calls from your wrist</li>\n        <li>Health tracking: heart rate, SpO2, blood pressure and sleep</li>\n        <li>Sports modes and female health tracking</li>\n        <li>IP67 water resistance, stainless steel body, 320mAh battery</li>\n        <li>Notifications, voice assistant and remote controls</li>\n        <li>1-year brand warranty on the listing</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men and women who want a premium-looking AMOLED smartwatch with calling and health tracking, backed by a brand warranty.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Dany</li>\n        <li>Model: Evolution</li>\n        <li>Display: 1.43-inch AMOLED, 466x466</li>\n        <li>Calling: Bluetooth 5.1 calling</li>\n        <li>Health: Heart rate, SpO2, blood pressure, sleep</li>\n        <li>Water resistance: IP67</li>\n        <li>Battery: 320mAh</li>\n        <li>Warranty: 1-year brand warranty</li>\n        <li>Price: Rs. 8,999 on Daraz Pakistan (was Rs. 29,999)</li>\n        <li>Rating: 4.2/5 from 17 ratings</li>\n        <li>Seller: Audionic (Flagship)</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is the rating strong?</strong><br />Honestly, it has only 17 ratings so far at 4.2/5 — a small number. The 1-year brand warranty and flagship seller are the reassurance here; check recent reviews on Daraz before ordering.</p>\n      <p><strong>Is it in stock?</strong><br />Please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 16 live re-verify (Daraz page crawled 04:57 UTC): in stock, Rs. 1,839, 4.6/5 · 48 ratings. No deeplink — generic SHBQD.
     dict(key='kingarthur', name='Scents N Secrets King Arthur Perfume 50ml EDP for Men',
          benefit='Woody aromatic fragrance for men — citrus, spicy, amber and musk, long lasting with moderate to strong projection, plus a free tester perfume in the listing. 50ml EDP.',
@@ -1368,7 +1368,7 @@ PRODUCTS = [
          details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Warm wool material for cold weather</li>\n        <li>2.5 meter size; colours Black, Brown, Off White</li>\n        <li>Traditional men\'s winter shawl / chadar style</li>\n        <li>Rated 4.7/5 from 267 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men who want a traditional warm shawl for winter, masjid and daily wear.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: No Brand</li>\n        <li>Product: Kashmiri Dhussa Shawl for Men — Wool, 2.5 Meter</li>\n        <li>Type: Wool shawl, 2.5 meter</li>\n        <li>For: Men</li>\n        <li>Price: Rs. 999 on Daraz Pakistan (was Rs. 1,450)</li>\n        <li>Rating: 4.7/5 from 267 ratings</li>\n        <li>Seller: Gadget shop (Lahore)</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>What size is the shawl?</strong><br />2.5 meter, per the Daraz listing. Please confirm the colour variant before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 18 live re-verify (Daraz page crawled 04:58 UTC): in stock, Rs. 1,600, 4.7/5 · 63 ratings. No deeplink — generic SHBQD.
     dict(key='speedychopper', name='Manual Speedy Chopper 900ml — Hand Pull, 5 Stainless Steel Blades',
-         benefit='Large 900ml hand-pull chopper with 5 stainless steel blades for onions, vegetables and salad — no electricity needed. Listing said almost sold out when checked.',
+         benefit='Large 900ml hand-pull chopper with 5 stainless steel blades for onions, vegetables and salad — no electricity needed.',
          price='Rs. 1,600', was=None, rating='4.7/5 · 63 ratings', url=SHBQD, og_image='https://hhcnewapp.blr1.cdn.digitaloceanspaces.com/uploads/2025/12/19/2011cbd2e586d0410ceac9a0d004ea4f.jpg', checked="18 December 2026",
          seo_title='Manual Speedy Chopper 900ml — Rs. 1,600 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Manual Speedy Chopper 900ml price in Pakistan: Rs. 1,600 on Daraz Pakistan. Manual hand-pull chopper, 900ml, 5 blades. Rated 4.7/5 from 63 ratings on Daraz. Price checked 18 December 2026. Order on Daraz Pakistan.',
@@ -1431,11 +1431,11 @@ PRODUCTS = [
          details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>2 bottles in one pack: Floral Goodness + Pink Romance, 100ml each</li>\n        <li>Body mist format — lighter than EDP, easy for daily refresh</li>\n        <li>Rated 4.8/5 from 40 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> women who want two everyday fresh scents, or a giftable pack at a low price.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Scented Pakistan</li>\n        <li>Product: Scented Pakistan Body Mist Pack of 2 for Women — Floral Goodness and Pink Romance 100ml Each</li>\n        <li>Type: Pack of 2 body mists, 100ml each</li>\n        <li>For: Women</li>\n        <li>Price: Rs. 1,394 on Daraz Pakistan (was Rs. 1,499)</li>\n        <li>Rating: 4.8/5 from 40 ratings</li>\n        <li>Seller: Scented Pakistan</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is this perfume or body mist?</strong><br />Body mist — lighter than an EDP perfume. You get two 100ml bottles, Floral Goodness and Pink Romance.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 19 live re-verify (Daraz page crawled 04:58 UTC): in stock, Rs. 4,399, 4.7/5 · 35 ratings. No deeplink — generic SHBQD.
     dict(key='skyblue', name='Colour Me Sky Blue Perfume 100ml EDP for Women by Milton Lloyd',
-         benefit='Chypre floral EDP with orange blossom, honey, amber, woody notes and musk in the full 100ml bottle. This price is for the 100ml variant; the listing said almost sold out when checked.',
+         benefit='Chypre floral EDP with orange blossom, honey, amber, woody notes and musk in the full 100ml bottle. This price is for the 100ml variant.',
          price='Rs. 4,399', was=None, rating='4.7/5 · 35 ratings', url=SHBQD, og_image='https://cdn.dsmcdn.com/mnresize/620/920/ty1678/prod/QC/20250516/19/0ab2c65d-93c2-36fb-8e96-71ec75d2d6aa/1_org_zoom.jpg', checked="19 December 2026",
          seo_title='Colour Me Sky Blue Perfume 100ml EDP for Women by Milton Lloyd — Rs. 4,399 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Colour Me Sky Blue Perfume 100ml EDP for Women by Milton Lloyd price in Pakistan: Rs. 4,399 on Daraz Pakistan. 100ml EDP. Rated 4.7/5 from 35 ratings on Daraz. Price checked 19 December 2026. Order on Daraz Pakistan.',
-         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Full-size 100ml Eau de Parfum bottle</li>\n        <li>Notes per listing: orange blossom, honey, amber, woody, musk</li>\n        <li>Rated 4.7/5 from 35 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> women who like fresh floral-musky fragrances for daily wear.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Colour Me by Milton Lloyd</li>\n        <li>Product: Colour Me Sky Blue Perfume 100ml EDP for Women by Milton Lloyd</li>\n        <li>Type: 100ml EDP</li>\n        <li>For: Women</li>\n        <li>Price: Rs. 4,399 on Daraz Pakistan for the 100ml variant</li>\n        <li>Rating: 4.7/5 from 35 ratings</li>\n        <li>Seller: MSQ</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Which size is this price for?</strong><br />Rs. 4,399 is the 100ml variant price. Please select \'Perfume 100ml\' on the Daraz page and confirm before ordering — the listing said almost sold out when we checked.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
+         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Full-size 100ml Eau de Parfum bottle</li>\n        <li>Notes per listing: orange blossom, honey, amber, woody, musk</li>\n        <li>Rated 4.7/5 from 35 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> women who like fresh floral-musky fragrances for daily wear.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Colour Me by Milton Lloyd</li>\n        <li>Product: Colour Me Sky Blue Perfume 100ml EDP for Women by Milton Lloyd</li>\n        <li>Type: 100ml EDP</li>\n        <li>For: Women</li>\n        <li>Price: Rs. 4,399 on Daraz Pakistan for the 100ml variant</li>\n        <li>Rating: 4.7/5 from 35 ratings</li>\n        <li>Seller: MSQ</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Which size is this price for?</strong><br />Rs. 4,399 is the 100ml variant price. Please select \'Perfume 100ml\' on the Daraz page and confirm before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 19 live re-verify (Daraz page crawled 04:58 UTC): in stock, Rs. 1,399, 4.8/5 · 30 ratings. No deeplink — generic SHBQD.
     dict(key='ameeroud', name='Musk Al Mahal Ameer Al Oud Attar Oil 12ml — Concentrated Oud Fragrance',
          benefit='Rich oud, woody and floral concentrated attar oil in a 12ml bottle for men and women. This is attar oil, not a spray perfume.',
@@ -1473,7 +1473,7 @@ PRODUCTS = [
          details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Full-size 100ml Eau de Parfum bottle (Ramz Gold, not Ramz Silver)</li>\n        <li>For men and women</li>\n        <li>Rated 4.5/5 so far — honestly, from 23 ratings on this listing</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men and women who want a Lattafa EDP with a warm, rich character.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Lattafa</li>\n        <li>Product: Lattafa Ramz Gold Perfume 100ml EDP for Men and Women</li>\n        <li>Type: 100ml EDP</li>\n        <li>For: Men and women</li>\n        <li>Price: Rs. 5,140 on Daraz Pakistan for the 100ml variant (was Rs. 6,200)</li>\n        <li>Rating: 4.5/5 from 23 ratings</li>\n        <li>Seller: Daraz seller (92% positive seller ratings)</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Why does the listing show lower prices too?</strong><br />The listing range runs Rs. 1,740 to Rs. 5,140 across variants. Rs. 5,140 is the 100ml variant — please select 100ml on the Daraz page and confirm before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 19 live re-verify (Daraz page crawled 04:58 UTC): in stock, Rs. 1,240, 4.9/5 · 21 ratings. No deeplink — generic SHBQD.
     dict(key='chocomusk', name='Al Rehab Choco Musk Perfume 50ml EDP Spray',
-         benefit='Sweet chocolate, vanilla and white musk EDP spray in a 50ml bottle. This is the 50ml spray, not the 6ml roll-on attar. The listing said almost sold out when checked, and ratings are still few.',
+         benefit='Sweet chocolate, vanilla and white musk EDP spray in a 50ml bottle. This is the 50ml spray, not the 6ml roll-on attar. Ratings are still few.',
          price='Rs. 1,240', was='Rs. 1,500', rating='4.9/5 · 21 ratings', url=SHBQD, og_image='https://www.allattar.com/wp-content/uploads/2026/05/al-rehab-chocomusk.png', checked="19 December 2026",
          seo_title='Al Rehab Choco Musk Perfume 50ml EDP Spray — Rs. 1,240 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Al Rehab Choco Musk Perfume 50ml EDP Spray price in Pakistan: Rs. 1,240 on Daraz Pakistan (was Rs. 1,500). 50ml EDP spray. Rated 4.9/5 from 21 ratings on Daraz. Price checked 19 December 2026. Order on Daraz Pakistan.',
@@ -1564,7 +1564,7 @@ PRODUCTS = [
          details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>6 sharp stainless blades for fruits and shakes</li>\n        <li>USB rechargeable via power bank, laptop or car charger</li>\n        <li>Portable and lightweight for gym, office and travel</li>\n        <li>Rated 4.6/5 from 92 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> anyone who makes single-serve smoothies and shakes on the go.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: No brand stated on listing</li>\n        <li>Product: USB Rechargeable Juicer Blender — 6-Blade Portable Smoothie Maker</li>\n        <li>Type: Portable rechargeable juicer blender</li>\n        <li>For: Kitchen, gym and travel</li>\n        <li>Price: Rs. 2,000 on Daraz Pakistan</li>\n        <li>Rating: 4.6/5 from 92 ratings</li>\n        <li>Seller: PrimeValue Store</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>What is the capacity?</strong><br />The listing does not state the capacity in ml — please check the product photos and ask the seller on Daraz before ordering. No warranty is stated.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Batch 4 live re-verify Dec 19 2026: in stock, Rs. 7,540, 4.4/5 · 25 ratings. No deeplink — generic SHBQD.
     dict(key='sogoheater', name='Sogo JPN-79 Ceramic Fan Heater — 750W / 1500W, Oscillating, Tip-Over Switch',
-         benefit='Ceramic fan heater with 750W and 1500W heat settings, wide-angle oscillating base, overheat protection, safety tip-over switch and a cool-fan mode for summer. Ratings are still few and no warranty is stated. The listing said almost sold out when checked.',
+         benefit='Ceramic fan heater with 750W and 1500W heat settings, wide-angle oscillating base, overheat protection, safety tip-over switch and a cool-fan mode for summer. Ratings are still few and no warranty is stated.',
          price='Rs. 7,540', was='Rs. 13,099', rating='4.4/5 · 25 ratings', url=SHBQD, og_image='https://trendstore.com.pk/wp-content/uploads/2024/12/FGHJFDHJXDFHXCHXDH-430x430.jpg', checked="19 December 2026",
          seo_title='Sogo JPN-79 Ceramic Fan Heater — Rs. 7,540 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Sogo JPN-79 Ceramic Fan Heater price in Pakistan: Rs. 7,540 on Daraz Pakistan (was Rs. 13,099). Ceramic fan heater, 750W / 1500W. Rated 4.4/5 from 25 ratings on Daraz. Price checked 19 December 2026. Order on Daraz Pakistan.',
@@ -1585,11 +1585,11 @@ PRODUCTS = [
          details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Full-size 100ml Eau de Parfum bottle</li>\n        <li>Notes per listing: oud, saffron, cinnamon, rose, sandalwood, incense, amber, leather, musk, vanilla</li>\n        <li>Rated 4.7/5 from 294 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men and women who want a warm, sweet Arabic fragrance for evenings and winter.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Lattafa</li>\n        <li>Product: Lattafa Raghba Perfume 100ml EDP for Men and Women</li>\n        <li>Type: 100ml EDP</li>\n        <li>For: Men and women</li>\n        <li>Price: Rs. 3,597 on Daraz Pakistan for the 100ml variant (was Rs. 5,390)</li>\n        <li>Rating: 4.7/5 from 294 ratings</li>\n        <li>Seller: Shop ForEver</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Why does the listing show lower prices too?</strong><br />The listing range runs Rs. 1,370 to Rs. 3,597 across variants. Rs. 3,597 is the 100ml variant — please select 100ml on the Daraz page and confirm before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Batch 4 live re-verify Dec 19 2026: in stock, Rs. 3,414, 4.9/5 · 65 ratings. No deeplink — generic SHBQD.
     dict(key='afshan', name='Rasasi Afshan Perfume 100ml EDP for Men and Women',
-         benefit='Arabic Eau de Parfum in the full 100ml bottle for men and women. The listing said almost sold out when checked.',
+         benefit='Arabic Eau de Parfum in the full 100ml bottle for men and women.',
          price='Rs. 3,414', was='Rs. 5,380', rating='4.9/5 · 65 ratings', url=SHBQD, og_image='https://img.drz.lazcdn.com/static/pk/p/d5ce7c691795e1e55b478484f6021d9f.jpg_720x720q80.jpg', checked="19 December 2026",
          seo_title='Rasasi Afshan Perfume 100ml EDP for Men and Women — Rs. 3,414 on Daraz Pakistan | Terrabloom Smart Finds',
          seo_desc='Rasasi Afshan Perfume 100ml EDP for Men and Women price in Pakistan: Rs. 3,414 on Daraz Pakistan (was Rs. 5,380). 100ml EDP. Rated 4.9/5 from 65 ratings on Daraz. Price checked 19 December 2026. Order on Daraz Pakistan.',
-         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Full-size 100ml Eau de Parfum bottle</li>\n        <li>Arabic fragrance for men and women</li>\n        <li>Rated 4.9/5 from 65 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men and women who want a Rasasi EDP at a friendly price.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Rasasi</li>\n        <li>Product: Rasasi Afshan Perfume 100ml EDP for Men and Women</li>\n        <li>Type: 100ml EDP</li>\n        <li>For: Men and women</li>\n        <li>Price: Rs. 3,414 on Daraz Pakistan (was Rs. 5,380)</li>\n        <li>Rating: 4.9/5 from 65 ratings</li>\n        <li>Seller: Shop ForEver</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is it in stock?</strong><br />It was in stock when we checked, but the listing said almost sold out — please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
+         details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Full-size 100ml Eau de Parfum bottle</li>\n        <li>Arabic fragrance for men and women</li>\n        <li>Rated 4.9/5 from 65 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> men and women who want a Rasasi EDP at a friendly price.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Brand: Rasasi</li>\n        <li>Product: Rasasi Afshan Perfume 100ml EDP for Men and Women</li>\n        <li>Type: 100ml EDP</li>\n        <li>For: Men and women</li>\n        <li>Price: Rs. 3,414 on Daraz Pakistan (was Rs. 5,380)</li>\n        <li>Rating: 4.9/5 from 65 ratings</li>\n        <li>Seller: Shop ForEver</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>Is it in stock?</strong><br />Please confirm stock on the Daraz page before ordering.</p>\n      <p><strong>How do I order?</strong><br />Tap the orange Check Live Price on Daraz button on this page. It will take you to Daraz, where you can place your order and pay on delivery where available.</p>\n    </section>'),
     # Batch 4 live re-verify Dec 19 2026: in stock, Rs. 7,510, 4.7/5 · 50 ratings. No deeplink — generic SHBQD.
     dict(key='maahir', name='Lattafa Maahir Perfume 100ml EDP for Men and Women',
          benefit='Full-size 100ml Eau de Parfum from Lattafa for men and women, in its distinctive horse-head bottle design.',
@@ -1826,7 +1826,7 @@ cards_html = "\n".join(card(p) for p in _home_order)
 # Catch 22 excluded — flash sale ended, live Rs. 3,180 (over Rs. 3,000).
 TOP_PERFUME_KEYS = ["blacksilver", "saifulmalook", "yara", "merryme",
                     "smashhead", "janan", "khamrahspray", "rehabsilver",
-                    "heartdesire", "catch22"]
+                    "heartdesire", "catch22", "romanian", "kingarthur"]
 _bykey_home = {p["key"]: p for p in PRODUCTS}
 def _top_card(k):
     p = _bykey_home[k]
@@ -2181,7 +2181,7 @@ PAGE = f'''<!doctype html>
     <p><a href="best-perfumes-under-2500-pakistan/">Best Perfumes Under Rs. 2,500</a> &middot; <a href="top-perfumes-under-3000-pakistan/">Top Perfumes Under Rs. 3,000</a> &middot; <a href="janan-sport-vs-khamrah-perfume/">Janan Sport vs Khamrah</a> &middot; <a href="khamrah-vs-oud-mood-perfume/">Khamrah vs Oud Mood</a></p>
   </section>
 
-  <h2 style="text-align:center;color:#177245;margin:22px 0 0;">Top 10 Perfumes — Most Rated on Daraz</h2>
+  <h2 style="text-align:center;color:#177245;margin:22px 0 0;">Top 12 Perfumes — Most Rated on Daraz</h2>
   <p style="text-align:center;max-width:760px;margin:8px auto 0;font-size:14px;"><strong>How to order:</strong> 1) Tap <strong>Copy Product Name</strong> &nbsp; <strong>2)</strong> Tap <strong>Check Live Price on Daraz</strong> &nbsp; 3) If Daraz opens its homepage, paste the name in the Daraz search bar and match the price and rating on the card.</p>
   <div class="grid">
 {top_perfume_cards_html}
@@ -2194,22 +2194,7 @@ PAGE = f'''<!doctype html>
     <p>Scents N Secrets ke teen perfumes compare karein: <a href="romanian-blue-vs-king-arthur-vs-m97/">Romanian Blue vs King Arthur vs M-97</a></p>
   </section>
 
-  <details id="all-products"><summary style="text-align:center;color:#177245;margin:26px 0 0;font-size:24px;font-weight:800;cursor:pointer;">All Products — Perfumes First, Other Categories Below (tap to open)</summary>
-
-{SEARCH_HTML}
-
-  <div class="filters" role="group" aria-label="Filter products by category">
-{_filters_html}
-  </div>
-
-{SORT_HTML}
-
-  <div class="grid" id="all-products-grid">
-{cards_html}
-  </div>
-
-  <p id="no-results" class="no-results" hidden style="display:none">No products found — try another word.</p>
-  </details>
+  <section class="roundup-banner"><h2>All Products</h2><p>Perfumes ke ilawa baaki sab products alag page par hain taake homepage halka rahe.</p><a class="roundup-btn" href="all-products/">See All Products &rarr;</a></section>
 
   <p class="note">Top perfumes checked on Daraz on 21 December 2026. Other products checked in Nov–Dec 2026 — each product page shows its own checked date. Prices may change; the price on Daraz at checkout is final.</p>
 
@@ -2274,6 +2259,17 @@ out = os.path.join(ROOT, "index.html")
 with open(out, "w", encoding="utf-8") as f:
     f.write(PAGE)
 print(f"index.html: {os.path.getsize(out)/1024:.0f} KB")
+# All Products alag page (homepage halka)
+_ap_dir=os.path.join(ROOT,"all-products");os.makedirs(_ap_dir,exist_ok=True)
+_ap_cards=cards_html.replace('href="','href="../').replace('href="../../','href="../')
+# card links are slug/ -> ../slug/ ; external http links got ../https fix
+_ap_cards=_ap_cards.replace('href="../http','href="http')
+_ap=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>All Products | Terrabloom Smart Finds</title><meta name="description" content="All Terrabloom Smart Finds products — perfumes first, Daraz prices and ratings in Pakistan."/><link rel="canonical" href="{SITE}/all-products/"/>{GA_SNIPPET}<style>{{}}</style></head><body><header><h1>Terrabloom Smart Finds</h1><p>Daraz finds in Pakistan — real prices &amp; ratings.</p></header><div class="wrap"><a class="back" href="../">← Homepage</a><h2 style="text-align:center;color:#177245">All Products — Perfumes First</h2>{SEARCH_HTML}<div class="filters">{{}}</div>{SORT_HTML}<div class="grid" id="all-products-grid">{_ap_cards}</div><p id="no-results" hidden style="display:none">No products found — try another word.</p></div>{FILTER_SCRIPT}</body></html>"""
+# inject CSS/filters safely
+_ap=_ap.replace('<style>{}</style>','<style>'+PAGE.split('<style>')[1].split('</style>')[0]+'</style>',1)
+_ap=_ap.replace('<div class="filters">{}</div>','<div class="filters">'+_filters_html+'</div>',1)
+with open(os.path.join(_ap_dir,"index.html"),"w",encoding="utf-8") as f:f.write(_ap)
+print("all-products KB",len(_ap)//1024)
 
 # ---- One page per product (each product gets its own Google result) ----
 PRODUCT_CSS = """
@@ -2444,10 +2440,10 @@ def product_page(p):
 <header>
   <img class="logo" src="{logo}" alt="Terrabloom Smart Finds logo — rabbit mascot" />
   <h1>🌱 Terrabloom Smart Finds</h1>
-  <p>Budget perfumes in Pakistan — real Daraz prices &amp; ratings.</p>
+  <p>{'Budget perfumes in Pakistan — real Daraz prices &amp; ratings.' if CAT_OF[p["key"]]=="beauty" and p["key"] not in _NON_PERFUME_BEAUTY else 'Daraz finds in Pakistan — real prices &amp; ratings.'}</p>
 </header>
 <div class="wrap">
-  <a class="back" href="../">← All products</a>
+  <a class="back" href="../all-products/">← All products</a>
   <article class="product">
     <img src="{uris[p["key"]]}" alt="{html.escape(PHOTOS[p["key"]][1])}" />
     <div class="product-body">
@@ -2573,10 +2569,10 @@ checklist_html = f'''<!doctype html>
 <header>
   <img class="logo" src="{logo}" alt="Terrabloom Smart Finds logo — rabbit mascot" />
   <h1>🌱 Terrabloom Smart Finds</h1>
-  <p>Budget perfumes in Pakistan — real Daraz prices &amp; ratings.</p>
+  <p>{'Budget perfumes in Pakistan — real Daraz prices &amp; ratings.' if CAT_OF[p["key"]]=="beauty" and p["key"] not in _NON_PERFUME_BEAUTY else 'Daraz finds in Pakistan — real prices &amp; ratings.'}</p>
 </header>
 <div class="wrap">
-  <a class="back" href="../">← All products</a>
+  <a class="back" href="../all-products/">← All products</a>
   <section class="gift-hero">
     <p class="gift-kicker">December FREE Gift</p>
     <h2>FREE Smart Buyer&rsquo;s <span class="gold">Checklist</span></h2>
@@ -2687,10 +2683,10 @@ roundup_html = f'''<!doctype html>
 <header>
   <img class="logo" src="{logo}" alt="Terrabloom Smart Finds logo — rabbit mascot" />
   <h1>🌱 Terrabloom Smart Finds</h1>
-  <p>Budget perfumes in Pakistan — real Daraz prices &amp; ratings.</p>
+  <p>{'Budget perfumes in Pakistan — real Daraz prices &amp; ratings.' if CAT_OF[p["key"]]=="beauty" and p["key"] not in _NON_PERFUME_BEAUTY else 'Daraz finds in Pakistan — real prices &amp; ratings.'}</p>
 </header>
 <div class="wrap">
-  <a class="back" href="../">← All products</a>
+  <a class="back" href="../all-products/">← All products</a>
   <h2 class="section-title" style="margin-top: 18px;">Top 5 Daraz Finds Under Rs. 5,000</h2>
   <p class="intro">Five finds, all under five thousand rupees. Each one passed our checks — real price, real ratings, and a seller you can trust. Tap a product to see full details.</p>
 {chr(10).join(_roundup_item(_BYKEY[_k], _i, ROUNDUP_WHYS, "Under Rs. 5,000", roundup_uris) for _i, _k in enumerate(ROUNDUP_KEYS, 1))}
@@ -2771,10 +2767,10 @@ roundup2_html = f'''<!doctype html>
 <header>
   <img class="logo" src="{logo}" alt="Terrabloom Smart Finds logo — rabbit mascot" />
   <h1>🌱 Terrabloom Smart Finds</h1>
-  <p>Budget perfumes in Pakistan — real Daraz prices &amp; ratings.</p>
+  <p>{'Budget perfumes in Pakistan — real Daraz prices &amp; ratings.' if CAT_OF[p["key"]]=="beauty" and p["key"] not in _NON_PERFUME_BEAUTY else 'Daraz finds in Pakistan — real prices &amp; ratings.'}</p>
 </header>
 <div class="wrap">
-  <a class="back" href="../">← All products</a>
+  <a class="back" href="../all-products/">← All products</a>
   <h2 class="section-title" style="margin-top: 18px;">{ROUNDUP2_TITLE}</h2>
   <p class="intro">Five finds, all under two thousand rupees. Each one passed our checks — real price, real ratings, and a seller you can trust. Tap a product to see full details.</p>
 {chr(10).join(_roundup_item(_BYKEY[_k], _i, ROUNDUP2_WHYS, ROUNDUP2_CAP, roundup2_uris) for _i, _k in enumerate(ROUNDUP2_KEYS, 1))}
@@ -2854,10 +2850,10 @@ roundup3_html = f'''<!doctype html>
 <header>
   <img class="logo" src="{logo}" alt="Terrabloom Smart Finds logo — rabbit mascot" />
   <h1>🌱 Terrabloom Smart Finds</h1>
-  <p>Budget perfumes in Pakistan — real Daraz prices &amp; ratings.</p>
+  <p>{'Budget perfumes in Pakistan — real Daraz prices &amp; ratings.' if CAT_OF[p["key"]]=="beauty" and p["key"] not in _NON_PERFUME_BEAUTY else 'Daraz finds in Pakistan — real prices &amp; ratings.'}</p>
 </header>
 <div class="wrap">
-  <a class="back" href="../">← All products</a>
+  <a class="back" href="../all-products/">← All products</a>
   <h2 class="section-title" style="margin-top: 18px;">{ROUNDUP3_TITLE}</h2>
   <p class="intro">Five finds, all under one thousand rupees. Each one passed our checks — real price, real ratings, and a seller you can trust. Tap a product to see full details, or order it right from this page.</p>
 {chr(10).join(_roundup_item(_BYKEY[_k], _i, ROUNDUP3_WHYS, ROUNDUP3_CAP, roundup3_uris) for _i, _k in enumerate(ROUNDUP3_KEYS, 1))}
@@ -3113,10 +3109,10 @@ for _c in COMPARISONS:
 <header>
   <img class="logo" src="{logo}" alt="Terrabloom Smart Finds logo — rabbit mascot" />
   <h1>🌱 Terrabloom Smart Finds</h1>
-  <p>Budget perfumes in Pakistan — real Daraz prices &amp; ratings.</p>
+  <p>{'Budget perfumes in Pakistan — real Daraz prices &amp; ratings.' if CAT_OF[p["key"]]=="beauty" and p["key"] not in _NON_PERFUME_BEAUTY else 'Daraz finds in Pakistan — real prices &amp; ratings.'}</p>
 </header>
 <div class="wrap">
-  <a class="back" href="../">← All products</a>
+  <a class="back" href="../all-products/">← All products</a>
   <h2 class="section-title" style="margin-top: 18px;">{html.escape(_c["title"])}</h2>
   <p class="intro">{html.escape(_c["intro"])}</p>
   {_table}
@@ -3167,7 +3163,7 @@ print(f"privacy-policy.html: {len(_priv_html)/1024:.1f} KB")
 PRICE_CHANGED_DEC9 = {"vermicompost", "neem", "seeds", "compost", "sunscreen",
                       "powerbank", "pump", "dealistaan", "catch22", "zeroelite",
                       "zeroluna", "dt900"}
-sitemap_urls = [SITE + "/"] + [f"{SITE}/{SLUGS[p['key']]}/" for p in PRODUCTS] + [CHECKLIST_URL, ROUNDUP_URL, ROUNDUP2_URL, ROUNDUP3_URL] + COMPARISON_URLS + [PRIVACY_URL]
+sitemap_urls = [SITE + "/", SITE + "/all-products/"] + [f"{SITE}/{SLUGS[p['key']]}/" for p in PRODUCTS] + [CHECKLIST_URL, ROUNDUP_URL, ROUNDUP2_URL, ROUNDUP3_URL] + COMPARISON_URLS + [PRIVACY_URL]
 sitemap_new = {SITE + "/", ROUNDUP_URL, f"{SITE}/{SLUGS['rainsuit']}/", f"{SITE}/{SLUGS['dt900']}/"}
 sitemap_dec9 = ({SITE + "/", CHECKLIST_URL, ROUNDUP_URL, PRIVACY_URL} |
                 {f"{SITE}/{SLUGS[k]}/" for k in PRICE_CHANGED_DEC9})
