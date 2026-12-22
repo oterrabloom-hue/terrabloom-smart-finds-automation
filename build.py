@@ -1796,7 +1796,7 @@ def card(p):
     pn = price_num(p)
     price_attr = f' data-price="{pn}"' if pn is not None else ' data-price=""'
     return f'''<article class="card" data-category="{CAT_OF[p["key"]]}"{price_attr}>
-      <img src="{uris[p["key"]]}" alt="{html.escape(alt)}" loading="lazy" />
+      <img src="{html.escape(p.get("og_image") or uris[p["key"]], quote=True)}" alt="{html.escape(alt)}" loading="lazy" />
       <div class="card-body">
         <h3><a href="{SLUGS[p["key"]]}/">{html.escape(p["name"])}</a></h3>
         <p class="benefit">{html.escape(p["benefit"])}</p>
@@ -2445,7 +2445,7 @@ def product_page(p):
 <div class="wrap">
   <a class="back" href="../all-products/">← All products</a>
   <article class="product">
-    <img src="{uris[p["key"]]}" alt="{html.escape(PHOTOS[p["key"]][1])}" />
+    <img src="{html.escape(p.get("og_image") or uris[p["key"]], quote=True)}" alt="{html.escape(PHOTOS[p["key"]][1])}" />
     <div class="product-body">
       <h2>{html.escape(p["name"])}</h2>
       <p class="benefit">{html.escape(p["benefit"])}</p>
