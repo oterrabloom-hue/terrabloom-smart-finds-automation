@@ -134,16 +134,14 @@
       <p class="benefit">Warm winter puffer with a soft fur collar — blocks the cold wind and keeps the heat in.</p>
       <p class="rating">⭐ 5.0/5 · 27 ratings</p>
       <p class="price">Rs. 5,799</p>
-      <a class="btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="mens-faux-leather-puffer-jacket" data-page="product">Check Live Price on Daraz</a>
+      <a class="btn copy-open-btn" href="https://go.urtrackinglink.com/SHBQd" target="_blank" rel="sponsored noopener" data-track-order data-product="mens-faux-leather-puffer-jacket" data-page="product" data-copy-name="Men&#x27;s Black Faux Leather Puffer Jacket with Fur Collar">📋 Copy Name &amp; Open Daraz</a><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — 3 easy steps</h3>
         <ol>
-          <li><strong>Copy the exact product name</strong> with the green button below.</li>
-          <li><strong>Tap the orange Check Live Price on Daraz button</strong> above. If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Paste the name in the Daraz search bar</strong> and pick the listing that matches Rs. 5,799 and rating 5.0/5 · 27 ratings.</li>
+          <li><strong>Tap the orange 📋 Copy Name &amp; Open Daraz button above</strong> — ek hi tap me exact naam copy ho jayega aur Daraz open ho jayega.</li>
+          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Pick the listing that matches</strong> price <strong>Rs. 5,799</strong>, rating <strong>5.0/5 · 27 ratings</strong>.</li>
         </ol>
-        <button type="button" class="copy-name-btn" data-copy-name="Men&#x27;s Black Faux Leather Puffer Jacket with Fur Collar">Copy Product Name</button>
-        <p class="copy-name-msg" aria-live="polite"></p>
       </section>
       <p class="checked">Price checked on Daraz: 7 December 2026 — Daraz prices can change, the price at checkout is final.</p>
       <div class="share-box">
@@ -208,6 +206,24 @@
       var parts = ranges[j].getAttribute('data-delivery-range').split('-');
       ranges[j].textContent = fmt(addDays(parseInt(parts[0], 10))) + ' – ' + fmt(addDays(parseInt(parts[1], 10)));
     }
+    var openBtns = document.querySelectorAll('.copy-open-btn');
+    for (var o = 0; o < openBtns.length; o++) {
+      openBtns[o].addEventListener('click', function () {
+        var name = this.getAttribute('data-copy-name');
+        var box = this.parentNode;
+        var msg = box ? box.querySelector('.copy-name-msg') : null;
+        var ta = document.createElement('textarea');
+        ta.value = name; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(name).catch(function () {});
+        }
+        if (msg) msg.textContent = 'Name copied — Daraz search bar me paste karein.';
+        /* no preventDefault: one tap = copy + Daraz open (new tab) */
+      });
+    }
     var copyBtns = document.querySelectorAll('.copy-name-btn');
     for (var c = 0; c < copyBtns.length; c++) {
       copyBtns[c].addEventListener('click', function () {
@@ -216,7 +232,7 @@
         var msg = box ? box.querySelector('.copy-name-msg') : null;
         var self = this;
         function done() {
-          self.textContent = 'Copied! Now tap Check Live Price on Daraz';
+          self.textContent = 'Copied! Now tap Copy Name & Open Daraz';
           if (msg) msg.textContent = 'Name copied — paste it in the Daraz search bar.';
         }
         function fallback() {
