@@ -79,9 +79,9 @@
   .search-input { width: 100%; min-height: 48px; padding: 11px 16px; border-radius: 999px; border: 2px solid #177245; font-size: 16px; font-family: inherit; color: #1c2b1e; background: #fff; outline: none; }
   .search-input:focus { border-color: #125c37; box-shadow: 0 0 0 3px rgba(23,114,69,.2); }
   [hidden] { display: none !important; }
-  .trust-box { background: #fff; border: 1px solid #d8e2d8; border-radius: 14px; padding: 18px 20px; margin: 16px 0 4px; text-align: left; }
-  .trust-box h2 { margin: 0 0 8px; font-size: 20px; color: #177245; text-align: center; }
-  .trust-box ul { margin: 0; padding-left: 20px; font-size: 14px; }
+  .trust-box { background: #fff; border: 1px solid #d8e2d8; border-radius: 12px; padding: 12px 16px; margin: 14px 0 4px; text-align: left; }
+  .trust-box h2 { margin: 0 0 6px; font-size: 17px; color: #177245; text-align: center; }
+  .trust-box ul { margin: 0; padding-left: 18px; font-size: 13px; }
   .trust-box li { margin: 0 0 6px; }
   .no-results { text-align: center; color: #555; font-size: 15px; margin: 24px 0; }
   .coming { margin-top: 20px; background: #fff; border: 2px dashed #177245; border-radius: 14px; padding: 16px; display: flex; gap: 14px; align-items: center; }
@@ -101,7 +101,8 @@
   .social-rail .sr-th { background: #000; }
   .social-rail .sr-pin { background: #e60023; }
   .social-rail .sr-yt { background: #ff0000; }
-  @media (max-width: 480px) { .social-rail { right: 6px; gap: 6px; } .social-rail a { width: 40px; height: 40px; } .social-rail svg { width: 17px; height: 17px; } }
+  .social-rail svg, .footer-social svg { pointer-events: none; }
+  @media (max-width: 640px) { .social-rail { display: none; } }
   @media (max-width: 359px) { .social-rail { display: none; } }
   .share-box { margin-top: 16px; }
   .share-box p.share-title { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: #177245; }
@@ -1801,6 +1802,7 @@
     var sortSel = document.getElementById('sort-select');
     var searchInput = document.getElementById('search-input');
     var noResults = document.getElementById('no-results');
+    if (!grid || !sortSel || !searchInput || !noResults) return; /* homepage par sort/search nahi hota */
     var cards = Array.prototype.slice.call(document.querySelectorAll('#all-products-grid .card'));
     var currentFilter = 'all';
     var query = '';
