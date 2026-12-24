@@ -117,6 +117,26 @@
   .copy-name-btn:hover { background: #125c37; }
   .copy-name-msg { margin: 6px 0 0; font-size: 13px; color: #177245; min-height: 16px; text-align: center; }
   .card .copy-name-btn { margin-top: 8px; padding: 10px 12px; font-size: 14px; }
+  .copy-steps { display: grid; gap: 10px; margin-top: 10px; }
+  .step-row { display: flex; align-items: center; gap: 10px; }
+  .step-num { flex: 0 0 34px; width: 34px; height: 34px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; }
+  .step-num1 { background: #177245; }
+  .step-num2 { background: #F85606; }
+  .btn-step1 { flex: 1; text-align: center; background: #177245; color: #fff; border: 2px solid #177245; font-weight: 800; padding: 14px 16px; border-radius: 12px; font-size: 17px; cursor: pointer; font-family: inherit; }
+  .btn-step1:hover { background: #125c37; }
+  .btn-step1.copied { background: #e6f4ea; color: #177245; border-color: #177245; }
+  .btn-step1.copied:hover { background: #e6f4ea; }
+  .btn-step2 { flex: 1; display: block; text-align: center; background: #fff; color: #F85606; border: 2px solid #F85606; font-weight: 800; padding: 13px 16px; border-radius: 12px; font-size: 17px; text-decoration: none; }
+  .btn-step2:hover { background: #fff4ec; }
+  .btn-step2.ready { background: #F85606; color: #fff; }
+  .btn-step2.ready:hover { background: #D14905; }
+  .paste-hint { margin: 0 0 0 44px; text-align: center; font-size: 14px; color: #555; }
+  .match-box { background: #fff4e0; border-radius: 12px; padding: 12px 16px; font-size: 15px; line-height: 1.55; color: #1c2b1e; text-align: left; }
+  .copy-toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(20px); z-index: 9999; width: min(92vw, 440px); background: #14532d; color: #fff; border-radius: 14px; padding: 16px 18px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.35); opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; font-size: 16px; line-height: 1.45; }
+  .copy-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
+  .copy-toast .toast-title { font-size: 19px; font-weight: 800; display: block; margin-bottom: 4px; }
+  .copy-toast .toast-name { display: block; background: rgba(255,255,255,.16); border-radius: 8px; padding: 6px 10px; margin: 8px 0; font-weight: 700; word-break: break-word; }
+  .copy-toast a.toast-open { display: inline-block; margin-top: 8px; background: #F85606; color: #fff; font-weight: 800; text-decoration: none; padding: 10px 18px; border-radius: 10px; }
 </style>
 </head>
 <body>
@@ -134,13 +154,14 @@
       <p class="benefit">Elegant oriental woody EDP with vanilla, spicy notes, cedar, amber and rosewood in a 50ml bottle for men and women. Note: 50ml, not 100ml.</p>
       <p class="rating">⭐ 4.8/5 · 46 ratings</p>
       <p class="price">Rs. 2,150 <span class="was">Rs. 2,499</span></p>
-      <a class="btn copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="swiss-arabian-bakhoor-al-arais-50ml-edp" data-page="product" data-copy-name="Swiss Arabian Bakhoor Al Arais Perfume 50ml EDP">📋 Copy Name &amp; Open Daraz</a><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Swiss Arabian Bakhoor Al Arais Perfume 50ml EDP">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="swiss-arabian-bakhoor-al-arais-50ml-edp" data-page="product" data-copy-name="Swiss Arabian Bakhoor Al Arais Perfume 50ml EDP">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 2,150 ke aas paas<br />Store: Beejee&#x27;s (Karachi)</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
-        <h3>How to order on Daraz — 3 easy steps</h3>
+        <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Tap the orange 📋 Copy Name &amp; Open Daraz button above</strong> — ek hi tap me exact naam copy ho jayega aur Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Beejee&#x27;s (Karachi)</strong>, price <strong>Rs. 2,150</strong>, rating <strong>4.8/5 · 46 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Beejee&#x27;s (Karachi)</strong>, price <strong>Rs. 2,150</strong>, rating <strong>4.8/5 · 46 ratings</strong>.</li>
         </ol>
       </section>
       <p class="checked">Price checked on Daraz: 18 December 2026 — Daraz prices can change, the price at checkout is final.</p>
@@ -176,7 +197,7 @@
       </ul>
       <h3>Common questions</h3>
       <p><strong>What size is the bottle?</strong><br />50ml EDP — a medium bottle, not 100ml. Please check the size suits you before ordering.</p>
-      <p><strong>How do I order?</strong><br />Tap the orange button on this page: Copy Name &amp; Open Daraz copies the exact product name and opens Daraz in one tap (direct-link products open the exact listing) — paste the name in the Daraz search bar and match the store, price and rating shown here, then place your order and pay on delivery where available.</p>
+      <p><strong>How do I order?</strong><br />pehle ‘Naam Copy Karein’ button se exact product naam copy karein, phir ‘Daraz Kholein’ button dabayein (direct-link products seedha exact listing kholte hain) — Daraz search bar mein naam paste karein and match the store, price and rating shown here, then place your order and pay on delivery where available.</p>
     </section>
     </div>
   </article>
@@ -209,11 +230,29 @@
       var parts = ranges[j].getAttribute('data-delivery-range').split('-');
       ranges[j].textContent = fmt(addDays(parseInt(parts[0], 10))) + ' – ' + fmt(addDays(parseInt(parts[1], 10)));
     }
-    var openBtns = document.querySelectorAll('.copy-open-btn');
-    for (var o = 0; o < openBtns.length; o++) {
-      openBtns[o].addEventListener('click', function () {
-        var name = this.getAttribute('data-copy-name');
-        var box = this.parentNode;
+    var toast = document.createElement('div');
+    toast.className = 'copy-toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+    var toastTimer = null;
+    function showToast(html, ms) {
+      toast.innerHTML = html;
+      toast.className = 'copy-toast show';
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.className = 'copy-toast'; }, ms || 6000);
+    }
+    function esc(t) {
+      return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+    var step1Btns = document.querySelectorAll('.copy-step1-btn');
+    for (var s1 = 0; s1 < step1Btns.length; s1++) {
+      step1Btns[s1].addEventListener('click', function () {
+        var btn = this;
+        var name = btn.getAttribute('data-copy-name');
+        var wrap = btn.closest ? btn.closest('.copy-steps') : btn.parentNode;
+        var step2 = wrap ? wrap.querySelector('.copy-open-btn') : null;
+        var box = wrap ? wrap.parentNode : btn.parentNode;
         var msg = box ? box.querySelector('.copy-name-msg') : null;
         var ta = document.createElement('textarea');
         ta.value = name; ta.style.position = 'fixed'; ta.style.opacity = '0';
@@ -223,8 +262,59 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(name).catch(function () {});
         }
-        if (msg) msg.textContent = 'Name copied — Daraz search bar me paste karein.';
-        /* no preventDefault: one tap = copy + Daraz open (new tab) */
+        btn.innerHTML = '✓ Naam copy ho gaya';
+        btn.className = btn.className + ' copied';
+        if (step2) step2.className = step2.className + ' ready';
+        if (msg) msg.textContent = 'Ab Daraz Kholein dabayein, search bar mein paste karein.';
+        showToast('<span class="toast-title">✓ Naam copy ho gaya!</span>' +
+          '<span class="toast-name">' + esc(name) + '</span>' +
+          'Ab <strong>Daraz Kholein</strong> dabayein aur search bar mein <strong>paste</strong> karein.', 7000);
+      });
+    }
+    var openBtns = document.querySelectorAll('.copy-open-btn');
+    for (var o = 0; o < openBtns.length; o++) {
+      openBtns[o].addEventListener('click', function (ev) {
+        /* Dec 24 user concern: pehle COPY, confirmation dikhao, PHIR Daraz.
+           Pehle Daraz foran khul jata tha, copy ka pata hi nahi chalta tha. */
+        ev.preventDefault();
+        var btn = this;
+        var name = btn.getAttribute('data-copy-name');
+        var href = btn.getAttribute('href');
+        var wrap2 = btn.closest ? btn.closest('.copy-steps') : btn.parentNode;
+        var box = wrap2 ? wrap2.parentNode : btn.parentNode;
+        var msg = box ? box.querySelector('.copy-name-msg') : null;
+        var copied = false;
+        var ta = document.createElement('textarea');
+        ta.value = name; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { copied = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(name).then(function () { copied = true; }, function () {});
+        }
+        var step1 = wrap2 ? wrap2.querySelector('.copy-step1-btn') : null;
+        if (step1 && step1.className.indexOf('copied') < 0) {
+          step1.innerHTML = '✓ Naam copy ho gaya';
+          step1.className = step1.className + ' copied';
+        }
+        if (btn.className.indexOf('ready') < 0) btn.className = btn.className + ' ready';
+        var original = btn.innerHTML;
+        btn.innerHTML = '✓ Naam copy ho gaya! Daraz khul raha hai…';
+        if (msg) msg.textContent = 'Naam copy ho gaya — Daraz search bar mein paste karein.';
+        showToast('<span class="toast-title">✓ Naam copy ho gaya!</span>' +
+          '<span class="toast-name">' + esc(name) + '</span>' +
+          'Daraz khul raha hai — wahan <strong>search bar mein paste</strong> karein, phir yehi product chunein (price / store match karein).', 7000);
+        setTimeout(function () {
+          btn.innerHTML = original;
+          var win = window.open(href, '_blank', 'noopener');
+          if (!win) {
+            /* popup block: copy ho chuka hai, manual link do */
+            showToast('<span class="toast-title">✓ Naam copy ho gaya!</span>' +
+              '<span class="toast-name">' + esc(name) + '</span>' +
+              'Ab Daraz kholein aur search bar mein <strong>paste</strong> karein:' +
+              '<br /><a class="toast-open" href="' + esc(href) + '" target="_blank" rel="sponsored noopener">Daraz kholein →</a>', 15000);
+          }
+        }, 1100);
       });
     }
     var copyBtns = document.querySelectorAll('.copy-name-btn');
@@ -235,7 +325,7 @@
         var msg = box ? box.querySelector('.copy-name-msg') : null;
         var self = this;
         function done() {
-          self.textContent = 'Copied! Now tap Copy Name & Open Daraz';
+          self.textContent = '✓ Naam copy ho gaya';
           if (msg) msg.textContent = 'Name copied — paste it in the Daraz search bar.';
         }
         function fallback() {
