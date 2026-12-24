@@ -110,13 +110,21 @@
   .copy-name-btn:hover { background: #125c37; }
   .copy-name-msg { margin: 6px 0 0; font-size: 13px; color: #177245; min-height: 16px; text-align: center; }
   .card .copy-name-btn { margin-top: 8px; padding: 10px 12px; font-size: 14px; }
-  .copy-step-hint { margin: 6px 0 0; font-size: 13px; color: #40513f; text-align: center; }
-  .copy-steps { display: grid; gap: 8px; }
-  .btn-step1 { display: block; width: 100%; text-align: center; background: #177245; color: #fff; border: 0; font-weight: 800; padding: 13px 16px; border-radius: 10px; font-size: 16px; cursor: pointer; font-family: inherit; }
+  .copy-steps { display: grid; gap: 10px; margin-top: 10px; }
+  .step-row { display: flex; align-items: center; gap: 10px; }
+  .step-num { flex: 0 0 34px; width: 34px; height: 34px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; }
+  .step-num1 { background: #177245; }
+  .step-num2 { background: #F85606; }
+  .btn-step1 { flex: 1; text-align: center; background: #177245; color: #fff; border: 2px solid #177245; font-weight: 800; padding: 14px 16px; border-radius: 12px; font-size: 17px; cursor: pointer; font-family: inherit; }
   .btn-step1:hover { background: #125c37; }
-  .btn-step1.copied { background: #14532d; outline: 3px solid #86efac; }
-  .btn-step2 { display: block; text-align: center; }
-  .btn-step2.ready { outline: 3px solid #fbbf24; }
+  .btn-step1.copied { background: #e6f4ea; color: #177245; border-color: #177245; }
+  .btn-step1.copied:hover { background: #e6f4ea; }
+  .btn-step2 { flex: 1; display: block; text-align: center; background: #fff; color: #F85606; border: 2px solid #F85606; font-weight: 800; padding: 13px 16px; border-radius: 12px; font-size: 17px; text-decoration: none; }
+  .btn-step2:hover { background: #fff4ec; }
+  .btn-step2.ready { background: #F85606; color: #fff; }
+  .btn-step2.ready:hover { background: #D14905; }
+  .paste-hint { margin: 0 0 0 44px; text-align: center; font-size: 14px; color: #555; }
+  .match-box { background: #fff4e0; border-radius: 12px; padding: 12px 16px; font-size: 15px; line-height: 1.55; color: #1c2b1e; text-align: left; }
   .copy-toast { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%) translateY(20px); z-index: 9999; width: min(92vw, 440px); background: #14532d; color: #fff; border-radius: 14px; padding: 16px 18px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.35); opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; font-size: 16px; line-height: 1.45; }
   .copy-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); pointer-events: auto; }
   .copy-toast .toast-title { font-size: 19px; font-weight: 800; display: block; margin-bottom: 4px; }
@@ -157,14 +165,14 @@
       <p class="benefit">Attar oil concentrate, 12ml pocket bottle for men, rated 4.6/5 · 4,064 ratings. Dab-on attar, not a spray.</p>
       <p class="rating">⭐ 4.6/5 · 4,064 ratings</p>
       <p class="price">Rs. 1,890 <span class="was">Rs. 2,100</span></p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Musk Al Mahal Black and Silver Attar 12ml for Men">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="musk-al-mahal-black-and-silver-attar-12ml-men" data-page="comparison" data-copy-name="Musk Al Mahal Black and Silver Attar 12ml for Men">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Musk Al Mahal Black and Silver Attar 12ml for Men">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="musk-al-mahal-black-and-silver-attar-12ml-men" data-page="comparison" data-copy-name="Musk Al Mahal Black and Silver Attar 12ml for Men">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 1,890 ke aas paas<br />Store: Musk Al Mahal store on Daraz</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Musk Al Mahal store on Daraz</strong>, price <strong>Rs. 1,890</strong>, rating <strong>4.6/5 · 4,064 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Musk Al Mahal store on Daraz</strong>, price <strong>Rs. 1,890</strong>, rating <strong>4.6/5 · 4,064 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../musk-al-mahal-black-and-silver-attar-12ml-men/">View Product Details</a>
@@ -178,14 +186,14 @@
       <p class="benefit">Aromatic aquatic 50ml EDP spray for men at Rs. 1,350, rated 4.7/5 · 3,583 ratings.</p>
       <p class="rating">⭐ 4.7/5 · 3,583 ratings</p>
       <p class="price">Rs. 1,350</p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Scents N Stories Saif ul Malook Perfume 50ml for Men">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="scents-n-stories-saif-ul-malook-50ml-men" data-page="comparison" data-copy-name="Scents N Stories Saif ul Malook Perfume 50ml for Men">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Scents N Stories Saif ul Malook Perfume 50ml for Men">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="scents-n-stories-saif-ul-malook-50ml-men" data-page="comparison" data-copy-name="Scents N Stories Saif ul Malook Perfume 50ml for Men">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 1,350 ke aas paas<br />Store: Scents N Stories on Daraz</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Scents N Stories on Daraz</strong>, price <strong>Rs. 1,350</strong>, rating <strong>4.7/5 · 3,583 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Scents N Stories on Daraz</strong>, price <strong>Rs. 1,350</strong>, rating <strong>4.7/5 · 3,583 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../scents-n-stories-saif-ul-malook-50ml-men/">View Product Details</a>
@@ -199,14 +207,14 @@
       <p class="benefit">Lattafa Yara perfumed body spray 200ml for women at Rs. 1,100, rated 4.8/5 · 3,036 ratings. Body spray, not the Yara EDP perfume.</p>
       <p class="rating">⭐ 4.8/5 · 3,036 ratings</p>
       <p class="price">Rs. 1,100 <span class="was">Rs. 1,800</span></p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Lattafa Yara Body Spray 200ml for Women">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="lattafa-yara-body-spray-200ml" data-page="comparison" data-copy-name="Lattafa Yara Body Spray 200ml for Women">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Lattafa Yara Body Spray 200ml for Women">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="lattafa-yara-body-spray-200ml" data-page="comparison" data-copy-name="Lattafa Yara Body Spray 200ml for Women">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 1,100 ke aas paas<br />Store: Shop ForEver</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Shop ForEver</strong>, price <strong>Rs. 1,100</strong>, rating <strong>4.8/5 · 3,036 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Shop ForEver</strong>, price <strong>Rs. 1,100</strong>, rating <strong>4.8/5 · 3,036 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../lattafa-yara-body-spray-200ml/">View Product Details</a>
@@ -220,14 +228,14 @@
       <p class="benefit">Floral fruity 50ml EDP spray for women at Rs. 1,705, rated 4.8/5 · 1,139 ratings.</p>
       <p class="rating">⭐ 4.8/5 · 1,139 ratings</p>
       <p class="price">Rs. 1,705</p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Scents N Stories Merry Me Perfume 50ml for Women">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="scents-n-stories-merry-me-50ml-women" data-page="comparison" data-copy-name="Scents N Stories Merry Me Perfume 50ml for Women">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Scents N Stories Merry Me Perfume 50ml for Women">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="scents-n-stories-merry-me-50ml-women" data-page="comparison" data-copy-name="Scents N Stories Merry Me Perfume 50ml for Women">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 1,705 ke aas paas<br />Store: Scents N Stories on Daraz</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Scents N Stories on Daraz</strong>, price <strong>Rs. 1,705</strong>, rating <strong>4.8/5 · 1,139 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Scents N Stories on Daraz</strong>, price <strong>Rs. 1,705</strong>, rating <strong>4.8/5 · 1,139 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../scents-n-stories-merry-me-50ml-women/">View Product Details</a>
@@ -241,14 +249,14 @@
       <p class="benefit">Original J. Janan Sport 30ml miniature from the official Junaid Jamshed store at Rs. 2,400, rated 4.8/5 · 78 ratings.</p>
       <p class="rating">⭐ 4.8/5 · 78 ratings</p>
       <p class="price">Rs. 2,400</p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="J. Janan Sport Perfume 30ml for Men">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="j-janan-sport-perfume-30ml" data-page="comparison" data-copy-name="J. Janan Sport Perfume 30ml for Men">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="J. Janan Sport Perfume 30ml for Men">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="j-janan-sport-perfume-30ml" data-page="comparison" data-copy-name="J. Janan Sport Perfume 30ml for Men">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 2,400 ke aas paas<br />Store: Junaid Jamshed (official store on Daraz)</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Junaid Jamshed (official store on Daraz)</strong>, price <strong>Rs. 2,400</strong>, rating <strong>4.8/5 · 78 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Junaid Jamshed (official store on Daraz)</strong>, price <strong>Rs. 2,400</strong>, rating <strong>4.8/5 · 78 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../j-janan-sport-perfume-30ml/">View Product Details</a>
@@ -262,14 +270,14 @@
       <p class="benefit">Khamrah scent as a 200ml perfumed deodorant body spray at Rs. 850, rated 4.7/5 · 301 ratings. Body spray, not the 100ml Khamrah EDP.</p>
       <p class="rating">⭐ 4.7/5 · 301 ratings</p>
       <p class="price">Rs. 850 <span class="was">Rs. 1,300</span></p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Lattafa Khamrah Body Spray 200ml — Perfumed Deodorant">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="lattafa-khamrah-body-spray-200ml" data-page="comparison" data-copy-name="Lattafa Khamrah Body Spray 200ml — Perfumed Deodorant">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Lattafa Khamrah Body Spray 200ml — Perfumed Deodorant">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="lattafa-khamrah-body-spray-200ml" data-page="comparison" data-copy-name="Lattafa Khamrah Body Spray 200ml — Perfumed Deodorant">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 850 ke aas paas<br />Store: Shopforever.pk (per Daraz search results)</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Shopforever.pk (per Daraz search results)</strong>, price <strong>Rs. 850</strong>, rating <strong>4.7/5 · 301 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Shopforever.pk (per Daraz search results)</strong>, price <strong>Rs. 850</strong>, rating <strong>4.7/5 · 301 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../lattafa-khamrah-body-spray-200ml/">View Product Details</a>
@@ -283,14 +291,14 @@
       <p class="benefit">Al Rehab Silver 35ml EDP spray for men and women at Rs. 1,030, rated 4.7/5 · 139 ratings. Small travel bottle.</p>
       <p class="rating">⭐ 4.7/5 · 139 ratings</p>
       <p class="price">Rs. 1,030 <span class="was">Rs. 1,570</span></p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Al Rehab Silver Perfume 35ml EDP for Men and Women">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="al-rehab-silver-perfume-35ml-edp" data-page="comparison" data-copy-name="Al Rehab Silver Perfume 35ml EDP for Men and Women">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Al Rehab Silver Perfume 35ml EDP for Men and Women">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="al-rehab-silver-perfume-35ml-edp" data-page="comparison" data-copy-name="Al Rehab Silver Perfume 35ml EDP for Men and Women">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 1,030 ke aas paas<br />Store: Shop ForEver</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Shop ForEver</strong>, price <strong>Rs. 1,030</strong>, rating <strong>4.7/5 · 139 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Shop ForEver</strong>, price <strong>Rs. 1,030</strong>, rating <strong>4.7/5 · 139 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../al-rehab-silver-perfume-35ml-edp/">View Product Details</a>
@@ -304,14 +312,14 @@
       <p class="benefit">Musk Al Mahal Heart Desire premium attar 12ml at Rs. 1,200, rated 4.6/5 · 143 ratings. Select the 12ml variant on Daraz.</p>
       <p class="rating">⭐ 4.6/5 · 143 ratings</p>
       <p class="price">Rs. 1,200</p>
-      <div class="copy-steps"><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Musk Al Mahal Heart Desire Premium Attar 12ml">Step 1: 📋 Copy Name</button><a class="btn btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="musk-al-mahal-heart-desire-attar-12ml" data-page="comparison" data-copy-name="Musk Al Mahal Heart Desire Premium Attar 12ml">Step 2: Open Daraz &rarr; Search me Paste Karein</a></div><p class="copy-step-hint">Pehle <strong>Step 1</strong> se naam copy karein, phir <strong>Step 2</strong> se Daraz khol kar search bar me <strong>paste</strong> karein</p><p class="copy-name-msg" aria-live="polite"></p>
+      <div class="copy-steps"><div class="step-row"><span class="step-num step-num1" aria-hidden="true">1</span><button type="button" class="btn-step1 copy-step1-btn" data-copy-name="Musk Al Mahal Heart Desire Premium Attar 12ml">Naam Copy Karein</button></div><div class="step-row"><span class="step-num step-num2" aria-hidden="true">2</span><a class="btn-step2 copy-open-btn" href="https://go.urtrackinglink.com/SHBQd?source=website&aff_sub=website" target="_blank" rel="sponsored noopener" data-track-order data-product="musk-al-mahal-heart-desire-attar-12ml" data-page="comparison" data-copy-name="Musk Al Mahal Heart Desire Premium Attar 12ml">Daraz Kholein</a></div><p class="paste-hint">Search bar mein paste karein</p><div class="match-box"><strong>Yehi product chunein:</strong><br />Price: Rs. 1,200 ke aas paas<br />Store: Musk Al Mahal store on Daraz</div></div><p class="copy-name-msg" aria-live="polite"></p>
       <section class="order-bridge" aria-label="How to order on Daraz">
         <h3>How to order on Daraz — easy steps</h3>
         <ol>
-          <li><strong>Step 1: 📋 Copy Name</strong> dabayein — exact naam copy ho jayega, green confirmation ayega.</li>
-          <li><strong>Step 2: Open Daraz</strong> dabayein — Daraz open ho jayega.</li>
-          <li><strong>Paste the name in the Daraz search bar.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
-          <li><strong>Pick the listing that matches</strong> store <strong>Musk Al Mahal store on Daraz</strong>, price <strong>Rs. 1,200</strong>, rating <strong>4.6/5 · 143 ratings</strong>.</li>
+          <li><strong>1) Naam Copy Karein</strong> dabayein — exact naam copy ho jayega, button par ✓ Naam copy ho gaya ayega.</li>
+          <li><strong>2) Daraz Kholein</strong> dabayein — Daraz open ho jayega.</li>
+          <li><strong>Search bar mein paste karein.</strong> If Daraz opens its homepage, do not worry — that is normal.</li>
+          <li><strong>Yehi product chunein</strong> — listing jo match kare store <strong>Musk Al Mahal store on Daraz</strong>, price <strong>Rs. 1,200</strong>, rating <strong>4.6/5 · 143 ratings</strong>.</li>
         </ol>
       </section>
       <a class="btn btn-details" href="../musk-al-mahal-heart-desire-attar-12ml/">View Product Details</a>
@@ -327,7 +335,7 @@
   </section>
   <section class="related"><h3>More comparisons</h3><ul><li><a href="../janan-sport-vs-khamrah-perfume/">Janan Sport vs Khamrah Perfume — Which Is Better in Pakistan?</a></li><li><a href="../khamrah-vs-oud-mood-perfume/">Khamrah vs Oud Mood — Which Lattafa Perfume Is Better?</a></li><li><a href="../top-perfumes-under-3000-pakistan/">Top Perfumes Under Rs. 3,000 in Pakistan — Daraz Prices Checked</a></li><li><a href="../romanian-blue-vs-king-arthur-vs-m97/">Romanian Blue vs King Arthur vs M-97 — Scents N Secrets Compared</a></li></ul></section>
   <p class="disclosure">Affiliate links — I may earn a small commission if you buy through these links, at no extra cost to you. #ad</p>
-  <p class="note">Prices and ratings checked on Daraz in December 2026 and may change — the price on Daraz at checkout is final. Tap Copy Name &amp; Open Daraz (one tap copies the name and opens Daraz), then paste the name in the Daraz search bar and match the store, price and rating.</p>
+  <p class="note">Prices and ratings checked on Daraz in December 2026 and may change — the price on Daraz at checkout is final. Pehle Naam Copy Karein, phir Daraz Kholein — search bar mein naam paste karein aur price aur store match wali listing chunein.</p>
   <footer>
     <p>Terrabloom Smart Finds — Best Daraz Finds in Pakistan 🇵🇰</p>
     <p>Contact: <a href="mailto:oterrabloom@gmail.com">oterrabloom@gmail.com</a> · <a href="../privacy-policy.html">Privacy Policy</a></p>
@@ -379,13 +387,13 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(name).catch(function () {});
         }
-        btn.innerHTML = '✅ Step 1 Done — Naam Copy Ho Gaya!';
+        btn.innerHTML = '✓ Naam copy ho gaya';
         btn.className = btn.className + ' copied';
         if (step2) step2.className = step2.className + ' ready';
-        if (msg) msg.textContent = 'Ab Step 2 dabayein: Daraz khulega, search bar me PASTE karein.';
-        showToast('<span class="toast-title">✅ Step 1 Done — Naam copy ho gaya!</span>' +
+        if (msg) msg.textContent = 'Ab Daraz Kholein dabayein, search bar mein paste karein.';
+        showToast('<span class="toast-title">✓ Naam copy ho gaya!</span>' +
           '<span class="toast-name">' + esc(name) + '</span>' +
-          'Ab <strong>Step 2: Open Daraz</strong> dabayein aur search bar me <strong>PASTE</strong> karein.', 7000);
+          'Ab <strong>Daraz Kholein</strong> dabayein aur search bar mein <strong>paste</strong> karein.', 7000);
       });
     }
     var openBtns = document.querySelectorAll('.copy-open-btn');
@@ -409,20 +417,26 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(name).then(function () { copied = true; }, function () {});
         }
+        var step1 = wrap2 ? wrap2.querySelector('.copy-step1-btn') : null;
+        if (step1 && step1.className.indexOf('copied') < 0) {
+          step1.innerHTML = '✓ Naam copy ho gaya';
+          step1.className = step1.className + ' copied';
+        }
+        if (btn.className.indexOf('ready') < 0) btn.className = btn.className + ' ready';
         var original = btn.innerHTML;
-        btn.innerHTML = '✅ Naam copy ho gaya! Daraz khul raha hai…';
-        if (msg) msg.textContent = 'Naam copy ho gaya — Daraz search bar me PASTE karein.';
-        showToast('<span class="toast-title">✅ Naam copy ho gaya!</span>' +
+        btn.innerHTML = '✓ Naam copy ho gaya! Daraz khul raha hai…';
+        if (msg) msg.textContent = 'Naam copy ho gaya — Daraz search bar mein paste karein.';
+        showToast('<span class="toast-title">✓ Naam copy ho gaya!</span>' +
           '<span class="toast-name">' + esc(name) + '</span>' +
-          'Daraz khul raha hai — wahan <strong>search bar me PASTE</strong> karein, phir store / price / rating match wali listing chunein.', 7000);
+          'Daraz khul raha hai — wahan <strong>search bar mein paste</strong> karein, phir yehi product chunein (price / store match karein).', 7000);
         setTimeout(function () {
           btn.innerHTML = original;
           var win = window.open(href, '_blank', 'noopener');
           if (!win) {
             /* popup block: copy ho chuka hai, manual link do */
-            showToast('<span class="toast-title">✅ Naam copy ho gaya!</span>' +
+            showToast('<span class="toast-title">✓ Naam copy ho gaya!</span>' +
               '<span class="toast-name">' + esc(name) + '</span>' +
-              'Ab Daraz kholein aur search bar me <strong>PASTE</strong> karein:' +
+              'Ab Daraz kholein aur search bar mein <strong>paste</strong> karein:' +
               '<br /><a class="toast-open" href="' + esc(href) + '" target="_blank" rel="sponsored noopener">Daraz kholein →</a>', 15000);
           }
         }, 1100);
@@ -436,7 +450,7 @@
         var msg = box ? box.querySelector('.copy-name-msg') : null;
         var self = this;
         function done() {
-          self.textContent = 'Copied! Now tap Step 2: Open Daraz';
+          self.textContent = '✓ Naam copy ho gaya';
           if (msg) msg.textContent = 'Name copied — paste it in the Daraz search bar.';
         }
         function fallback() {
