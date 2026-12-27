@@ -698,7 +698,7 @@ PRODUCTS = [
         <li>4 built-in cables: Type-C, Lightning, Micro USB and USB</li>
         <li>Dual USB plus Type-C ports, fast charging support</li>
         <li>Digital display shows battery level, with a bright LED torch</li>
-        <li>Rated 4.7/5 from 78 buyer ratings on Daraz</li>
+        <li>Rated 4.7/5 from 77 buyer ratings on Daraz</li>
       </ul>
       <p><strong>Best for:</strong> travellers, students and anyone facing load-shedding who wants one power bank for phone, torch and emergency charging — solar power bank 50000mAh price in Pakistan for this model is Rs. 5,999.</p>
       <h3>Product details</h3>
@@ -814,7 +814,7 @@ PRODUCTS = [
     dict(key="catch22", name="Catch 22 Perfume for Men — 100ml",
          benefit="Fruity fragrance with fresh pineapple, apple and bergamot top notes — lasts up to 12 hours.",
          price="Rs. 3,180", was=None, rating="4.5/5 · 6,842 ratings", url=SHBQD, og_image="https://img.drz.lazcdn.com/static/pk/p/efbae869097de609971075028fb48324.jpg_720x720q80.jpg", checked="22 December 2026",
-         seo_title="Catch 22 Price in Pakistan — 100ml Perfume for Men Rs. 3,180 | Terrabloom Smart Finds",
+         seo_title="Catch 22 Perfume 100ml Price in Pakistan — Rs. 3,180 | Terrabloom Smart Finds",
          seo_desc="Catch 22 price in Pakistan: Rs. 3,180 for the 100ml bottle on Daraz (50ml Rs. 1,985). Fruity chypre notes, seller says lasts up to 12 hours. Rated 4.5/5 from 6,842 ratings. Price checked 22 December 2026.",
          details_html="""<section class="details">
       <h3>Catch 22 price in Pakistan</h3>
@@ -1113,7 +1113,7 @@ PRODUCTS = [
     dict(key="khamrah", name="Khamrah by Lattafa Perfume 100ml EDP — Unisex",
          benefit="Warm, sweet and long lasting — cinnamon, nutmeg and bergamot open into praline, dates and tuberose, settling into vanilla, tonka bean, amberwood and myrrh. A 100ml eau de parfum for women and men.",
          price="Rs. 9,750", was="Rs. 10,910", rating="4.8/5 · 467 ratings", url=SHBQD, og_image="https://img.drz.lazcdn.com/static/pk/p/cf0a43f0d7c88e35b5034e42cc6b6a54.png_720x720q80.png", checked="20 December 2026",
-         seo_title="Khamrah by Lattafa 100ml EDP Unisex | Warm Sweet & Long Lasting | Rs. 9,750 Pakistan | Terrabloom Smart Finds",
+         seo_title="Lattafa Khamrah Perfume 100ml EDP Price in Pakistan — Rs. 9,750 | Terrabloom Smart Finds",
          seo_desc="Khamrah by Lattafa perfume price in Pakistan: Rs. 9,750 for the 100ml EDP, unisex, warm sweet and long lasting. Rated 4.8/5 from 467 ratings on Daraz. Cinnamon, praline, dates, vanilla and amberwood. Order Khamrah Lattafa on Daraz Pakistan.",
          details_html="""<section class="details">
       <h3>Why you will like it</h3>
@@ -1149,7 +1149,7 @@ PRODUCTS = [
     dict(key="bomber", name="HSK Fleece Bomber Jacket — Men & Women",
          benefit="Sardi ka style aur garmi ek sath — soft fleece insulated bomber jacket with full-zip front and ribbed cuffs, for men and women. Sizes S to XL.",
          price="Rs. 1,399", was="Rs. 3,999", rating="4.6/5 · 341 ratings", url=SHBQD, og_image="https://img.drz.lazcdn.com/g/kf/S3793cdc380284472871f6c6e3e870efef.jpg_720x720q80.jpg", checked="13 December 2026",
-         seo_title="HSK Fleece Bomber Jacket Rs. 1,399 Pakistan | 65% OFF Winter Jacket | Terrabloom Smart Finds",
+         seo_title="HSK Fleece Bomber Jacket Price in Pakistan — Rs. 1,399 | Terrabloom Smart Finds",
          seo_desc="HSK fleece bomber jacket price in Pakistan: Rs. 1,399 (was Rs. 3,999, 65% OFF). Fleece insulated winter jacket for men and women, full zip, ribbed cuffs, sizes S to XL. Rated 4.6/5 from 341 ratings on Daraz Pakistan.",
          details_html="""<section class="details">
       <h3>Why you will like it</h3>
@@ -1286,7 +1286,7 @@ PRODUCTS = [
     dict(key='halogen', name='Halogen Dish Heater — Sun Heater with Stand, 2 Heat Settings',
          benefit='12-inch dish heater (sun heater) with wide-angle oscillation and adjustable height stand — 2 heat settings from 300 to 600 watts for instant spot heating.',
          price='Rs. 2,199', was='Rs. 10,000', rating='4.9/5 · 284 ratings', url=SHBQD, og_image='https://img.drz.lazcdn.com/static/pk/p/80f605fcd9b3144525c6257f415edc3c.png_720x720q80.png', checked="19 December 2026",
-         seo_title='Sun Dish Heater Price in Pakistan — Halogen Heater Rs. 2,199 | Terrabloom Smart Finds',
+         seo_title='Halogen Sun Dish Heater Price in Pakistan — Rs. 2,199 | Terrabloom Smart Finds',
          seo_desc='Sun dish heater price in Pakistan: Rs. 2,199 for the halogen sun dish heater with stand, 2 heat settings 300-600W (was Rs. 10,000). Rated 4.9/5 from 284 ratings on Daraz. Order on Daraz Pakistan.',
          details_html='<section class="details">\n      <h3>Why you will like it</h3>\n      <ul>\n        <li>Sun halogen heating element — instant warmth, no waiting</li>\n        <li>12-inch dish with wide-angle oscillation to spread heat</li>\n        <li>Adjustable height 2-in-1 stand</li>\n        <li>2 heat settings: Hi / Low, 300 to 600 watts</li>\n        <li>Carbon tube, high-temperature resistant plastic body, 220V</li>\n        <li>Rated 4.9/5 from 284 buyer ratings on Daraz</li>\n        <li>Cash on Delivery available on the Daraz listing</li>\n      </ul>\n      <p><strong>Best for:</strong> homes, offices and shops that need quick spot heating in winter — point it where you sit and feel warm in seconds.</p>\n      <h3>Product details</h3>\n      <ul>\n        <li>Product: Halogen dish heater (sun heater)</li>\n        <li>Size: 12-inch dish with stand</li>\n        <li>Power: 300-600 watts, 2 settings (Hi / Low)</li>\n        <li>Features: Wide-angle oscillation, adjustable height</li>\n        <li>Voltage: 220V / 50Hz</li>\n        <li>Price: Rs. 2,199 on Daraz Pakistan (was Rs. 10,000)</li>\n        <li>Rating: 4.9/5 from 284 ratings</li>\n        <li>Seller: Mustafa Traders & company</li>\n      </ul>\n      <h3>Common questions</h3>\n      <p><strong>How much electricity does it use?</strong><br />The listing gives 300 to 600 watts across its 2 heat settings, so the low setting uses less electricity for mild cold.</p>\n      <p><strong>Which colour will I get?</strong><br />The listing says random colour — the colour/company design may vary. The heater itself and its features stay the same.</p>\n      <p><strong>How do I order?</strong><br />pehle ‘Naam Copy Karein’ button se exact product naam copy karein, phir ‘Daraz Kholein’ button dabayein (direct-link products seedha exact listing kholte hain) — Daraz search bar mein naam paste karein and match the store, price and rating shown here, then place your order and pay on delivery where available.</p>\n    </section>'),
     # Dec 16 live re-verify (Daraz page crawled 04:57 UTC): in stock, Rs. 2,049, 4.6/5 · 874 ratings. No deeplink — generic SHBQD.
@@ -2413,8 +2413,8 @@ cards_html = "\n".join(card(p) for p in _home_order)
 # Dec 21: all 4.5+ rated, 100+ ratings except Janan (78, official store);
 # Catch 22 excluded — flash sale ended, live Rs. 3,180 (over Rs. 3,000).
 TOP_PERFUME_KEYS = ["blacksilver", "saifulmalook", "yara", "merryme",
-                    "smashhead", "janan", "khamrahspray", "rehabsilver",
-                    "heartdesire", "catch22", "romanian", "kingarthur"]
+                    "silverwhite", "janan", "khamrahspray", "rehabsilver",
+                    "heartdesire", "whiteoudh", "romanian", "kingarthur"]  # sab Under Rs.2,500 (Dec27 audit)
 _bykey_home = {p["key"]: p for p in PRODUCTS}
 def _top_card(k):
     p = _bykey_home[k]
@@ -2777,6 +2777,8 @@ PAGE = f'''<!doctype html>
 <meta property="og:title" content="Terrabloom Smart Finds — Best Daraz Finds in Pakistan" />
 <meta property="og:description" content="Budget perfumes in Pakistan with real Daraz prices and ratings — best perfumes under Rs. 2,500, checked live." />
 <meta property="og:url" content="https://oterrabloom-hue.github.io/terrabloom-smart-finds-automation/" />
+<meta property="og:image" content="https://img.drz.lazcdn.com/static/pk/p/9774050463d64d1a4958255873788f7e.jpg_720x720q80.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 {GA_SNIPPET}
 <style>
   * {{ box-sizing: border-box; }}
@@ -2873,7 +2875,7 @@ PAGE = f'''<!doctype html>
   <section class="roundup-banner">
     <p class="roundup-kicker">Perfume Focus</p>
     <h2>Best Perfumes Under Rs. 2,500 in Pakistan</h2>
-    <p>Our most-rated budget perfumes, prices checked live on Daraz on 21 December 2026. Pehle Naam Copy Karein, phir Daraz Kholein — search bar mein naam paste karein aur store, price aur rating match karein.</p>
+    <p>Our most-rated budget perfumes, prices checked live on Daraz — har product page par uski checked date hai. Pehle Naam Copy Karein, phir Daraz Kholein — search bar mein naam paste karein aur store, price aur rating match karein.</p>
     <a class="roundup-btn" href="best-perfumes-under-2500-pakistan/">See Best Perfumes Under Rs. 2,500 &rarr;</a>
   </section>
 
@@ -2913,7 +2915,7 @@ PAGE = f'''<!doctype html>
 
   <section class="roundup-banner"><h2>All Products</h2><p>Perfumes ke ilawa baaki sab products alag page par hain taake homepage halka rahe.</p><a class="roundup-btn" href="all-products/">See All Products &rarr;</a></section>
 
-  <p class="note">Top perfumes checked on Daraz on 21 December 2026. Other products checked in Nov–Dec 2026 — each product page shows its own checked date. Prices may change; the price on Daraz at checkout is final.</p>
+  <p class="note">Site updated 27 December 2026. Prices checked on Daraz in Nov–Dec 2026 — each product page shows its own checked date. Prices may change; the price on Daraz at checkout is final.</p>
 
   <section class="roundup-banner">
     <p class="roundup-kicker">Under Rs. 5,000</p>
@@ -2978,10 +2980,10 @@ with open(out, "w", encoding="utf-8") as f:
 print(f"index.html: {os.path.getsize(out)/1024:.0f} KB")
 # All Products alag page (homepage halka)
 _ap_dir=os.path.join(ROOT,"all-products");os.makedirs(_ap_dir,exist_ok=True)
-_ap_cards=cards_html.replace('href="','href="../').replace('href="../../','href="../')
+_ap_cards="\n".join(card(p) for p in _home_order + [p for p in PRODUCTS if p not in _home_order]).replace('href="','href="../').replace('href="../../','href="../')
 # card links are slug/ -> ../slug/ ; external http links got ../https fix
 _ap_cards=_ap_cards.replace('href="../http','href="http')
-_ap=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>All Products in Pakistan — Perfumes, Prices & Ratings | Terrabloom Smart Finds</title><meta name="description" content="153+ products in Pakistan, perfumes first — Daraz prices and ratings checked live. Budget perfumes under Rs. 2,500, attars, body sprays and daily finds. Order on Daraz."/><link rel="canonical" href="{SITE}/all-products/"/>{GA_SNIPPET}<style>{{}}</style></head><body><header><h1>Terrabloom Smart Finds</h1><p>Daraz finds in Pakistan — real prices &amp; ratings.</p></header><div class="wrap"><a class="back" href="../">← Homepage</a><h2 style="text-align:center;color:#177245">All Products — Perfumes First</h2>{SEARCH_HTML}<div class="filters">{{}}</div>{SORT_HTML}<div class="grid" id="all-products-grid">{_ap_cards}</div><p id="no-results" hidden style="display:none">No products found — try another word.</p></div>{FILTER_SCRIPT}{DESIGN_SCRIPT}</body></html>"""
+_ap=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>All Products in Pakistan — Perfumes, Prices & Ratings | Terrabloom Smart Finds</title><meta name="description" content="{len(PRODUCTS)} products in Pakistan, perfumes first — Daraz prices and ratings checked live. Budget perfumes under Rs. 2,500, attars, body sprays and daily finds. Order on Daraz."/><link rel="canonical" href="{SITE}/all-products/"/><meta property="og:type" content="website"/><meta property="og:title" content="All Products — Terrabloom Smart Finds"/><meta property="og:description" content="{len(PRODUCTS)} products in Pakistan with Daraz prices and ratings."/><meta property="og:url" content="{SITE}/all-products/"/><meta property="og:image" content="https://img.drz.lazcdn.com/static/pk/p/9774050463d64d1a4958255873788f7e.jpg_720x720q80.jpg"/><meta name="twitter:card" content="summary_large_image"/>{GA_SNIPPET}<style>{{}}</style></head><body><header><h1>Terrabloom Smart Finds</h1><p>Daraz finds in Pakistan — real prices &amp; ratings.</p></header><div class="wrap"><a class="back" href="../">← Homepage</a><h2 style="text-align:center;color:#177245">All Products — Perfumes First</h2>{SEARCH_HTML}<div class="filters">{{}}</div>{SORT_HTML}<div class="grid" id="all-products-grid">{_ap_cards}</div><p id="no-results" hidden style="display:none">No products found — try another word.</p><footer><p>Terrabloom Smart Finds — {len(PRODUCTS)} products, prices checked on Daraz, each product page shows its checked date.</p><p>Contact: <a href="mailto:oterrabloom@gmail.com">oterrabloom@gmail.com</a> · <a href="../privacy-policy.html">Privacy Policy</a></p>{FOOTER_SOCIAL_HTML}</footer></div>{FILTER_SCRIPT}{DESIGN_SCRIPT}</body></html>"""
 # inject CSS/filters safely
 _ap=_ap.replace('<style>{}</style>','<style>'+PAGE.split('<style>')[1].split('</style>')[0]+'</style>',1)
 _ap=_ap.replace('<div class="filters">{}</div>','<div class="filters">'+_filters_html+'</div>',1)
@@ -3087,6 +3089,46 @@ DEAD_KEYS = {"puffer"}
 def schema_availability(key):
     return "https://schema.org/OutOfStock" if key in DEAD_KEYS else "https://schema.org/InStock"
 
+def _brand_of(p):
+    m = re.search(r"Brand:\s*([^<]+)", p.get("details_html") or "")
+    if m and not m.group(1).strip().lower().startswith("no brand"): return m.group(1).strip().rstrip(".")
+    for b in ["Lattafa","Armaf","Al Rehab","Ard Al Zaafaran","Scents N Stories","Scents N Secrets","Musk Al Mahal","Swiss Arabian","Hemani","Rasasi","Afnan","Audionic","Zero","J.","Colour Me","SUNLIV","KAMAL","HSK","Dealistaan","Marhaba","Dany","Sogo","BIN-B","mFood"]:
+        if p["name"].startswith(b) or (" "+b+" ") in (" "+p["name"]+" "): return b
+    return seller_of(p) or "Terrabloom Smart Finds"
+
+def product_ld(p):
+    """Merchant schema Dec27 audit. Truthful only: no invented gtin/review/
+    shipping cost; Daraz PK generic delivery/return; validUntil checked+30d."""
+    from datetime import datetime, timedelta
+    num = p["price"].replace("Rs.", "").replace(",", "").strip()
+    offer = {"@type": "Offer", "url": p["url"], "priceCurrency": "PKR",
+             "price": num, "availability": schema_availability(p["key"]),
+             "shippingDetails": {"@type": "OfferShippingDetails",
+                 "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "PK"},
+                 "deliveryTime": {"@type": "ShippingDeliveryTime",
+                     "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2, "unitCode": "DAY"},
+                     "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 5, "unitCode": "DAY"}}},
+             "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy",
+                 "applicableCountry": "PK",
+                 "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                 "merchantReturnDays": 14,
+                 "returnMethod": "https://schema.org/ReturnByMail",
+                 "returnFees": "https://schema.org/ReturnShippingFees"}}
+    try:
+        offer["priceValidUntil"] = (datetime.strptime(p["checked"], "%d %B %Y") + timedelta(days=30)).strftime("%Y-%m-%d")
+    except Exception:
+        pass
+    obj = {"@type": "Product", "name": p["name"], "description": p["benefit"],
+           "url": f"{SITE}/{SLUGS[p['key']]}/", "sku": SLUGS[p["key"]],
+           "brand": {"@type": "Brand", "name": _brand_of(p)}, "offers": offer}
+    if p.get("og_image"):
+        obj["image"] = p["og_image"]
+    rm = re.match(r"([0-9.]+)/5\s*·\s*([0-9,]+) ratings?", p["rating"] or "")
+    if rm:
+        obj["aggregateRating"] = {"@type": "AggregateRating", "ratingValue": rm.group(1),
+                                  "reviewCount": rm.group(2).replace(",", "")}
+    return obj
+
 def generic_seo_title(title):
     # Dec 25: generic-search formula (heater page lesson) —
     # "[search name incl. brand] Price in Pakistan — Rs. X | Terrabloom Smart Finds"
@@ -3135,17 +3177,7 @@ def product_page(p):
                      f'<meta property="product:availability" content="{"out of stock" if p["key"] in DEAD_KEYS else "in stock"}" />\n'
                      f'<meta property="og:price:amount" content="{num}" />\n'
                      f'<meta property="og:price:currency" content="PKR" />\n')
-        _ld_obj = {"@context": "https://schema.org", "@type": "Product",
-                   "name": p["name"], "description": p["benefit"], "url": url,
-                   "offers": {"@type": "Offer", "url": p["url"], "priceCurrency": "PKR",
-                              "price": num, "availability": schema_availability(p["key"])}}
-        if p.get("og_image"):
-            _ld_obj["image"] = p["og_image"]
-        _rm = re.match(r"([0-9.]+)/5\s*·\s*([0-9,]+) ratings", p["rating"] or "")
-        if _rm:
-            _ld_obj["aggregateRating"] = {"@type": "AggregateRating",
-                                          "ratingValue": _rm.group(1),
-                                          "reviewCount": _rm.group(2).replace(",", "")}
+        _ld_obj = {"@context": "https://schema.org", **product_ld(p)}
         ld = '<script type="application/ld+json">' + json.dumps(_ld_obj) + '</script>'
     _bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://oterrabloom-hue.github.io/terrabloom-smart-finds-automation/"},
@@ -3305,7 +3337,8 @@ def _picks_html():
         out.append(f'''<div class="pick">
       <h3>{html.escape(p["name"])}</h3>
       <p class="facts">{html.escape(p["price"])}{f" (list {p['was']})" if p["was"] else ""} &nbsp;|&nbsp; {html.escape(p["rating"])} </p>
-      <p class="links"><a href="../{SLUGS[key]}/">View product</a><span class="sep">|</span><a href="{SHBQD}" target="_blank" rel="sponsored noopener" data-track-order data-product="{SLUGS[key]}" data-page="checklist">Check Live Price on Daraz</a></p>
+      {buy_button_html(p, "checklist")}
+      <p class="links"><a href="../{SLUGS[key]}/">View product details</a></p>
     </div>''')
     return "\n".join(out)
 
@@ -3417,11 +3450,7 @@ _roundup_items = []
 for _i, _k in enumerate(ROUNDUP_KEYS, 1):
     _p = _BYKEY[_k]
     _num = _p["price"].replace("Rs.", "").replace(",", "").strip()
-    _roundup_items.append({"@type": "ListItem", "position": _i,
-        "item": {"@type": "Product", "name": _p["name"], "description": _p["benefit"],
-                 "url": f"{SITE}/{SLUGS[_k]}/",
-                 "offers": {"@type": "Offer", "url": _p["url"], "priceCurrency": "PKR",
-                            "price": _num, "availability": schema_availability(_k)}}})
+    _roundup_items.append({"@type": "ListItem", "position": _i, "item": product_ld(_p)})
 _ld_roundup = ('<script type="application/ld+json">' +
     json.dumps({"@context": "https://schema.org", "@type": "ItemList",
                 "name": "Top 5 Daraz Finds Under Rs. 5,000",
@@ -3439,6 +3468,8 @@ roundup_html = f'''<!doctype html>
 <meta property="og:title" content="Top 5 Daraz Finds Under Rs. 5,000 — Terrabloom Smart Finds" />
 <meta property="og:description" content="Five Daraz finds, all under five thousand rupees — prices and ratings checked on Daraz." />
 <meta property="og:url" content="{ROUNDUP_URL}" />
+<meta property="og:image" content="{_BYKEY[ROUNDUP_KEYS[0]]["og_image"]}" />
+<meta name="twitter:card" content="summary_large_image" />
 {_ld_roundup}
 {GA_SNIPPET}
 <style>{PRODUCT_CSS}{ROUNDUP_EXTRA_CSS}</style>
@@ -3504,11 +3535,7 @@ _roundup2_items = []
 for _i, _k in enumerate(ROUNDUP2_KEYS, 1):
     _p = _BYKEY[_k]
     _num = _p["price"].replace("Rs.", "").replace(",", "").strip()
-    _roundup2_items.append({"@type": "ListItem", "position": _i,
-        "item": {"@type": "Product", "name": _p["name"], "description": _p["benefit"],
-                 "url": f"{SITE}/{SLUGS[_k]}/",
-                 "offers": {"@type": "Offer", "url": _p["url"], "priceCurrency": "PKR",
-                            "price": _num, "availability": schema_availability(_k)}}})
+    _roundup2_items.append({"@type": "ListItem", "position": _i, "item": product_ld(_p)})
 _ld_roundup2 = ('<script type="application/ld+json">' +
     json.dumps({"@context": "https://schema.org", "@type": "ItemList",
                 "name": ROUNDUP2_TITLE,
@@ -3526,6 +3553,8 @@ roundup2_html = f'''<!doctype html>
 <meta property="og:title" content="{ROUNDUP2_TITLE} — Terrabloom Smart Finds" />
 <meta property="og:description" content="{ROUNDUP2_DESC}" />
 <meta property="og:url" content="{ROUNDUP2_URL}" />
+<meta property="og:image" content="{_BYKEY[ROUNDUP2_KEYS[0]]["og_image"]}" />
+<meta name="twitter:card" content="summary_large_image" />
 {_ld_roundup2}
 {GA_SNIPPET}
 <style>{PRODUCT_CSS}{ROUNDUP_EXTRA_CSS}</style>
@@ -3590,11 +3619,7 @@ _roundup3_items = []
 for _i, _k in enumerate(ROUNDUP3_KEYS, 1):
     _p = _BYKEY[_k]
     _num = _p["price"].replace("Rs.", "").replace(",", "").strip()
-    _roundup3_items.append({"@type": "ListItem", "position": _i,
-        "item": {"@type": "Product", "name": _p["name"], "description": _p["benefit"],
-                 "url": f"{SITE}/{SLUGS[_k]}/",
-                 "offers": {"@type": "Offer", "url": _p["url"], "priceCurrency": "PKR",
-                            "price": _num, "availability": schema_availability(_k)}}})
+    _roundup3_items.append({"@type": "ListItem", "position": _i, "item": product_ld(_p)})
 _ld_roundup3 = ('<script type="application/ld+json">' +
     json.dumps({"@context": "https://schema.org", "@type": "ItemList",
                 "name": ROUNDUP3_TITLE,
@@ -3612,6 +3637,8 @@ roundup3_html = f'''<!doctype html>
 <meta property="og:title" content="{ROUNDUP3_TITLE} — Terrabloom Smart Finds" />
 <meta property="og:description" content="{ROUNDUP3_DESC}" />
 <meta property="og:url" content="{ROUNDUP3_URL}" />
+<meta property="og:image" content="{_BYKEY[ROUNDUP3_KEYS[0]]["og_image"]}" />
+<meta name="twitter:card" content="summary_large_image" />
 {_ld_roundup3}
 {GA_SNIPPET}
 <style>{PRODUCT_CSS}{ROUNDUP_EXTRA_CSS}</style>
@@ -3775,7 +3802,7 @@ COMPARISONS = [
         slug="best-perfumes-under-2500-pakistan",
         title="Best Perfumes Under Rs. 2,500 in Pakistan — Daraz Prices Checked",
         desc="Best perfumes under Rs. 2,500 in Pakistan with live Daraz prices and ratings checked 25 December 2026: Black and Silver Attar, Saif ul Malook, Yara Body Spray, Merry Me, Janan Sport, Khamrah Body Spray, Al Rehab Silver and Heart Desire. Order on Daraz.",
-        intro="Eight proven budget perfumes under Rs. 2,500 in Pakistan — the best cheap perfumes for men and women on Daraz right now — every price and rating checked live on Daraz on 21 December 2026. How to order: tap Check Live Price on Daraz, and if Daraz opens its homepage, search the exact product name shown on the card — the price and rating on the card help you pick the right listing. Daraz prices move often; the price at checkout is always final.",
+        intro="Eight proven budget perfumes under Rs. 2,500 in Pakistan — the best cheap perfumes for men and women on Daraz right now — every price and rating checked live on Daraz on 21 December 2026. How to order: pehle Naam Copy Karein, phir Daraz Kholein — search bar mein naam paste karein aur store, price aur rating match karein. Daraz prices move often; the price at checkout is always final.",
         keys=["blacksilver", "saifulmalook", "yara", "merryme", "janan", "khamrahspray", "rehabsilver", "heartdesire"],
         badges={"blacksilver": "#1 · Most ratings · 12ml attar men", "saifulmalook": "#2 · Best value · 50ml men",
                 "yara": "#3 · Body spray women · 200ml", "merryme": "#4 · Best for women · 50ml",
@@ -3832,11 +3859,7 @@ for _c in COMPARISONS:
     for _i, _k in enumerate(_c["keys"], 1):
         _p = _BYKEY[_k]
         _num = _p["price"].replace("Rs.", "").replace(",", "").strip()
-        _items.append({"@type": "ListItem", "position": _i,
-            "item": {"@type": "Product", "name": _p["name"], "description": _p["benefit"],
-                     "url": f"{SITE}/{SLUGS[_k]}/",
-                     "offers": {"@type": "Offer", "url": _p["url"], "priceCurrency": "PKR",
-                                "price": _num, "availability": schema_availability(_k)}}})
+        _items.append({"@type": "ListItem", "position": _i, "item": product_ld(_p)})
     _ld = ('<script type="application/ld+json">' + json.dumps(
         {"@context": "https://schema.org", "@type": "ItemList", "name": _c["title"],
          "itemListElement": _items}) + '</script>')
@@ -3928,6 +3951,10 @@ _priv_src = os.path.join(ROOT, "privacy-policy-src.html")
 with open(_priv_src, encoding="utf-8") as _pf:
     _priv_html = _pf.read()
 assert len(_priv_html) > 1000, "privacy policy source looks empty"
+if "gtag/js" not in _priv_html:
+    _priv_html = _priv_html.replace("</head>", GA_SNIPPET + '<meta property="og:type" content="website" /><meta property="og:title" content="Privacy Policy — Terrabloom Smart Finds" /><meta property="og:description" content="Privacy Policy for Terrabloom Smart Finds." /><meta property="og:url" content="' + PRIVACY_URL + '" /><meta property="og:image" content="https://img.drz.lazcdn.com/static/pk/p/9774050463d64d1a4958255873788f7e.jpg_720x720q80.jpg" /></head>', 1)
+if "Follow us:" not in _priv_html:
+    _priv_html = _priv_html.replace("</body>", "<footer><p>Terrabloom Smart Finds — Best Daraz Finds in Pakistan</p>" + FOOTER_SOCIAL_HTML + "</footer></body>", 1)
 with open(os.path.join(ROOT, "privacy-policy.html"), "w", encoding="utf-8") as _pf:
     _pf.write(_priv_html)
 print(f"privacy-policy.html: {len(_priv_html)/1024:.1f} KB")
@@ -3978,7 +4005,7 @@ sitemap_batch9 = ({SITE + "/"} | {f"{SITE}/{SLUGS[k]}/" for k in
 sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 for u in sitemap_urls:
     prio = "1.0" if u == SITE + "/" else "0.8"
-    lm = ("2026-12-26" if u in sitemap_batch9 else "2026-12-25" if u in sitemap_batch8 else "2026-12-24" if u in sitemap_batch7 else "2026-12-23" if u in sitemap_batch6 else "2026-12-21" if u in sitemap_dec21 else "2026-12-20" if u in sitemap_shopboost else "2026-12-20" if u in sitemap_batch5 else "2026-12-19" if u in sitemap_batch4 else "2026-12-19" if u in sitemap_dec19 else "2026-12-18" if u in sitemap_dec18 else "2026-12-17" if u in sitemap_dec17 else "2026-12-16" if u in sitemap_dec16 else "2026-12-15" if u in sitemap_dec15 else "2026-12-14" if u in sitemap_dec14 else "2026-12-13" if u in sitemap_dec13 else "2026-12-12" if u in sitemap_dec12 else "2026-12-10" if u in sitemap_dec10 else "2026-12-09" if u in sitemap_dec9 else "2026-12-08" if u in sitemap_new else "2026-12-03")
+    lm = ("2026-12-27" if True else "2026-12-26" if u in sitemap_batch9 else "2026-12-25" if u in sitemap_batch8 else "2026-12-24" if u in sitemap_batch7 else "2026-12-23" if u in sitemap_batch6 else "2026-12-21" if u in sitemap_dec21 else "2026-12-20" if u in sitemap_shopboost else "2026-12-20" if u in sitemap_batch5 else "2026-12-19" if u in sitemap_batch4 else "2026-12-19" if u in sitemap_dec19 else "2026-12-18" if u in sitemap_dec18 else "2026-12-17" if u in sitemap_dec17 else "2026-12-16" if u in sitemap_dec16 else "2026-12-15" if u in sitemap_dec15 else "2026-12-14" if u in sitemap_dec14 else "2026-12-13" if u in sitemap_dec13 else "2026-12-12" if u in sitemap_dec12 else "2026-12-10" if u in sitemap_dec10 else "2026-12-09" if u in sitemap_dec9 else "2026-12-08" if u in sitemap_new else "2026-12-03")
     sitemap += f'  <url><loc>{u}</loc><lastmod>{lm}</lastmod><changefreq>weekly</changefreq><priority>{prio}</priority></url>\n'
 sitemap += "</urlset>\n"
 with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
