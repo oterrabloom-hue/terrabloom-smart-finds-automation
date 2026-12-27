@@ -34,7 +34,32 @@
       .muted{ color:var(--muted); font-size:14px; }
       .back{ display:inline-block; margin-top:26px; color:var(--green); font-weight:700; text-decoration:none; }
     </style>
-  </head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6K7MD40Q8K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6K7MD40Q8K');
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function track(link) {
+      try {
+        if (typeof gtag === 'function') {
+          gtag('event', 'order_click', {
+            'product': link.getAttribute('data-product') || 'unknown',
+            'page': link.getAttribute('data-page') || 'unknown',
+            'transport_type': 'beacon'
+          });
+        }
+      } catch (e) { /* tracking must never break the click */ }
+    }
+    var links = document.querySelectorAll('a[data-track-order]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { track(this); });
+    }
+  });
+</script><meta property="og:type" content="website" /><meta property="og:title" content="Privacy Policy — Terrabloom Smart Finds" /><meta property="og:description" content="Privacy Policy for Terrabloom Smart Finds." /><meta property="og:url" content="https://oterrabloom-hue.github.io/terrabloom-smart-finds-automation/privacy-policy.html" /><meta property="og:image" content="https://img.drz.lazcdn.com/static/pk/p/9774050463d64d1a4958255873788f7e.jpg_720x720q80.jpg" /></head>
   <body>
     <header>
       <div class="wrap">
@@ -87,5 +112,5 @@
         <a class="back" href="https://oterrabloom-hue.github.io/terrabloom-smart-finds-automation/">← Back to home</a>
       </div>
     </main>
-  </body>
+  <footer><p>Terrabloom Smart Finds — Best Daraz Finds in Pakistan</p><p>Follow us: <a href="https://www.facebook.com/1425699083958524" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/@TerrabloomSmartFinds" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/oterrabloom/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@oterrabloom" target="_blank" rel="noopener">Threads</a> · <a href="https://www.tiktok.com/@user9774046379152" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.pinterest.com/oterrabloom/" target="_blank" rel="noopener">Pinterest</a></p></footer></body>
 </html>
